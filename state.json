@@ -5,27 +5,24 @@
       "name": "Hyperliquid – 2e airdrop HYPE (spéculatif)",
       "chain": "Hyperliquid",
       "alive": true,
-      "summary": "Piste spéculative d'un second airdrop HYPE. Rien n'est annoncé par l'équipe.",
+      "summary": "Piste spéculative d'une 2e distribution HYPE. Rien n'est annoncé par l'équipe.",
       "potential": 3,
       "effort": 2,
       "risk": 3,
       "cost_usd": "0-50$",
       "deadline": "Aucune annonce",
       "deadline_date": "",
-      "next_action": "Surveiller les annonces officielles. Ne pas stake plus que le budget de 50 $.",
+      "next_action": "Rien à faire tant que rien n'est annoncé. Rester actif sur Hyperliquid si tu l'utilises déjà.",
       "who": "attendre",
-      "action_url": "",
+      "action_url": "https://app.hyperliquid.xyz",
       "how_to": [],
-      "steps": [
-        "Utiliser Hyperliquid normalement avec un seul wallet",
-        "Suivre les annonces officielles"
-      ],
+      "steps": [],
       "links": [
         "hyperliquid.xyz"
       ],
       "red_flags": [
-        "Aucun airdrop confirmé",
-        "Stake bloqué 1 jour, retrait en 7 jours"
+        "Aucune annonce officielle",
+        "Le stake est bloqué 1 jour et la sortie prend 7 jours"
       ],
       "eligibility": "",
       "sources": [],
@@ -36,14 +33,14 @@
       "name": "Arcus – Points Saison 1 (Robinhood Chain)",
       "chain": "Robinhood Chain",
       "alive": true,
-      "summary": "Programme de points Saison 1 sur Robinhood Chain. Fin estimée au S1 2027.",
+      "summary": "Programme de points S1 sur Robinhood Chain. Fin estimée S1 2027.",
       "potential": 3,
-      "effort": 2,
+      "effort": 3,
       "risk": 3,
       "cost_usd": "~5-20$",
       "deadline": "Fin S1 estimée S1 2027",
       "deadline_date": "",
-      "next_action": "Vérifier l'état de la saison sur le site officiel.",
+      "next_action": "Surveiller l'ouverture et les règles des points. Aucune urgence.",
       "who": "attendre",
       "action_url": "",
       "how_to": [],
@@ -62,31 +59,23 @@
       "name": "Variational – Points avant TGE $VAR",
       "chain": "Arbitrum / Omni",
       "alive": true,
-      "summary": "Perp DEX avec points avant le TGE de $VAR, prévu au T4 2026 sans date.",
+      "summary": "Perp DEX avec points avant TGE. TGE prévu T4 2026, non daté.",
       "potential": 4,
       "effort": 3,
       "risk": 3,
       "cost_usd": "~10-50$",
       "deadline": "TGE T4 2026, non daté",
       "deadline_date": "",
-      "next_action": "Vérifier si le TGE ou le claim est annoncé, puis garder une activité modérée avec un seul wallet.",
-      "who": "toi",
-      "action_url": "https://omni.variational.io",
-      "how_to": [
-        "Ouvrir le site officiel variational.io",
-        "Connecter ton wallet unique",
-        "Faire un peu de volume sans levier excessif"
-      ],
-      "steps": [
-        "Trader modestement",
-        "Surveiller l'annonce du TGE"
-      ],
+      "next_action": "Surveiller l'annonce du TGE et du snapshot.",
+      "who": "attendre",
+      "action_url": "https://variational.io",
+      "how_to": [],
+      "steps": [],
       "links": [
         "variational.io"
       ],
       "red_flags": [
-        "TGE non daté",
-        "Risque de perte en trading"
+        "TGE non daté"
       ],
       "eligibility": "",
       "sources": [],
@@ -97,27 +86,23 @@
       "name": "Jumper – Airdrop $JUMP (XP)",
       "chain": "Multi-chaînes",
       "alive": true,
-      "summary": "Les XP gagnés via des bridges et swaps serviront à l'airdrop $JUMP. TGE prévu au T4 2026, non daté.",
+      "summary": "Les XP gagnés via les bridges et swaps sur Jumper pourraient donner droit à $JUMP. TGE T4 2026, non daté.",
       "potential": 3,
       "effort": 2,
       "risk": 2,
       "cost_usd": "~5-20$",
       "deadline": "TGE T4 2026 non daté",
       "deadline_date": "",
-      "next_action": "Faire quelques bridges ou swaps utiles et surveiller l'annonce du TGE.",
-      "who": "toi",
+      "next_action": "Surveiller l'annonce du TGE et du snapshot. Ne pas faire de volume artificiel.",
+      "who": "attendre",
       "action_url": "https://jumper.exchange",
-      "how_to": [
-        "Aller sur jumper.exchange",
-        "Connecter ton wallet",
-        "Faire un bridge ou swap réel, sans approve illimité"
-      ],
+      "how_to": [],
       "steps": [],
       "links": [
         "jumper.exchange"
       ],
       "red_flags": [
-        "Calendrier flou"
+        "Date non confirmée"
       ],
       "eligibility": "",
       "sources": [],
@@ -128,27 +113,28 @@
       "name": "Extended – Xpoints avant TGE (XTEN)",
       "chain": "Starknet",
       "alive": true,
-      "summary": "Perp DEX avec des Xpoints convertis en XTEN. Signature le 29/11 à 9h30 et claim le 30/11 selon les infos suivies.",
+      "summary": "Perp DEX. La signature était ouverte jusqu'au 29/11 à 9h30. Le claim est prévu le 30/11, soit aujourd'hui.",
       "potential": 4,
-      "effort": 2,
-      "risk": 3,
+      "effort": 1,
+      "risk": 2,
       "cost_usd": "gas",
       "deadline": "29/11 9h30 signature, claim 30/11",
       "deadline_date": "2026-11-30",
-      "next_action": "Vérifier sur le site officiel si la signature est encore possible et si le claim ouvre le 30/11.",
+      "next_action": "Vérifier aujourd'hui sur le site officiel si le claim est ouvert, puis réclamer si tu es éligible.",
       "who": "toi",
       "action_url": "https://extended.exchange",
       "how_to": [
-        "Ouvrir extended.exchange en vérifiant le domaine",
-        "Connecter le wallet utilisé",
-        "Signer sans approve illimité"
+        "Ouvrir extended.exchange en tapant l'URL toi-même",
+        "Connecter ton wallet habituel et vérifier l'éligibilité",
+        "Signer le claim sans approve illimité"
       ],
       "steps": [],
       "links": [
         "extended.exchange"
       ],
       "red_flags": [
-        "Fenêtre de signature peut-être déjà fermée"
+        "Échéance aujourd'hui",
+        "Beaucoup de faux sites de claim"
       ],
       "eligibility": "",
       "sources": [],
@@ -159,22 +145,21 @@
       "name": "TxFlow – Points perp DEX (Saison 1)",
       "chain": "Multi-chaînes",
       "alive": true,
-      "summary": "Perp DEX avec points en Saison 1, fin prévue au T1 2027.",
+      "summary": "Perp DEX avec points en Saison 1, fin prévue T1 2027.",
       "potential": 3,
       "effort": 3,
       "risk": 3,
       "cost_usd": "~10-30$",
       "deadline": "Fin S1 T1 2027",
       "deadline_date": "",
-      "next_action": "Garder en veille et revérifier le site officiel avant tout dépôt.",
+      "next_action": "Suivi passif, aucune urgence.",
       "who": "attendre",
       "action_url": "",
       "how_to": [],
       "steps": [],
       "links": [],
       "red_flags": [
-        "Projet à revérifier",
-        "Site officiel non revérifié"
+        "Projet peu connu, site officiel à revérifier"
       ],
       "eligibility": "",
       "sources": [],
@@ -185,23 +170,23 @@
       "name": "QFEX – Perp DEX RWA (pré-points)",
       "chain": "Hors chaîne / L1",
       "alive": true,
-      "summary": "Perp DEX RWA avec pré-points, Saison 0 en cours.",
+      "summary": "Perp DEX RWA en Saison 0 de pré-points.",
       "potential": 3,
       "effort": 3,
       "risk": 3,
       "cost_usd": "~10-30$",
       "deadline": "Saison 0 en cours",
       "deadline_date": "",
-      "next_action": "Garder en veille.",
+      "next_action": "Suivi passif.",
       "who": "attendre",
-      "action_url": "",
+      "action_url": "https://qfex.com",
       "how_to": [],
       "steps": [],
       "links": [
         "qfex.com"
       ],
       "red_flags": [
-        "Pas de token confirmé"
+        "Pas de token annoncé"
       ],
       "eligibility": "",
       "sources": [],
@@ -212,22 +197,26 @@
       "name": "Elysium (L2 HyperEVM) / Ascend – Points",
       "chain": "HyperEVM",
       "alive": true,
-      "summary": "Points sur un L2 HyperEVM. Claim le 22/12 à 1h et fin de campagne le 29/12.",
+      "summary": "Claim le 22/12 à 1h, fin de campagne le 29/12.",
       "potential": 3,
       "effort": 2,
       "risk": 3,
       "cost_usd": "gas",
       "deadline": "22/12 1h claim, fin 29/12",
       "deadline_date": "2026-12-22",
-      "next_action": "Se préparer au claim du 22/12 sur le site officiel.",
-      "who": "attendre",
+      "next_action": "Préparer le claim du 22/12, en vérifiant le domaine officiel.",
+      "who": "toi",
       "action_url": "",
-      "how_to": [],
+      "how_to": [
+        "Retrouver le lien officiel via le compte X officiel du projet",
+        "Connecter ton wallet et vérifier l'éligibilité",
+        "Signer sans approve illimité"
+      ],
       "steps": [],
       "links": [],
       "red_flags": [
-        "Projet jeune",
-        "Site officiel à revérifier"
+        "Site officiel à revérifier",
+        "Risque de faux liens"
       ],
       "eligibility": "",
       "sources": [],
@@ -238,21 +227,27 @@
       "name": "Titan Exchange – Points testnet",
       "chain": "Solana",
       "alive": true,
-      "summary": "Points de testnet sans fin annoncée.",
+      "summary": "Points testnet, sans fin annoncée.",
       "potential": 3,
       "effort": 2,
       "risk": 2,
-      "cost_usd": "0$",
+      "cost_usd": "~0-5$",
       "deadline": "Pas de fin annoncée",
       "deadline_date": "",
-      "next_action": "Garder en veille.",
-      "who": "attendre",
-      "action_url": "",
-      "how_to": [],
+      "next_action": "Utiliser le testnet de temps en temps, sans dépôt réel.",
+      "who": "toi",
+      "action_url": "https://titan.exchange",
+      "how_to": [
+        "Ouvrir le site officiel",
+        "Utiliser le mode testnet",
+        "Faire quelques swaps testnet avec un seul wallet"
+      ],
       "steps": [],
-      "links": [],
+      "links": [
+        "titan.exchange"
+      ],
       "red_flags": [
-        "Pas de token confirmé"
+        "Aucun airdrop confirmé"
       ],
       "eligibility": "",
       "sources": [],
@@ -288,29 +283,29 @@
     "standx": {
       "slug": "standx",
       "name": "StandX – Claim DUSD (fermeture)",
-      "chain": "BNB Chain",
+      "chain": "Multi-chaînes",
       "alive": true,
-      "summary": "Claim DUSD lié à la fermeture du service. À récupérer avant le 31/12 à 8h UTC.",
+      "summary": "Le projet ferme. Les DUSD se récupèrent jusqu'au 31/12 à 8h UTC.",
       "potential": 2,
       "effort": 1,
       "risk": 2,
       "cost_usd": "gas",
       "deadline": "31/12 8h UTC claim",
       "deadline_date": "2026-12-31",
-      "next_action": "Si tu avais des fonds sur StandX, les réclamer avant le 31/12, sur le domaine officiel uniquement.",
+      "next_action": "Récupérer tes DUSD avant le 31/12 si tu as un solde.",
       "who": "toi",
       "action_url": "https://standx.com",
       "how_to": [
-        "Ouvrir standx.com et vérifier le domaine",
-        "Connecter le wallet concerné",
-        "Réclamer le DUSD sans approve illimité"
+        "Ouvrir standx.com en tapant l'URL toi-même",
+        "Connecter ton wallet",
+        "Retirer ou réclamer les DUSD"
       ],
       "steps": [],
       "links": [
         "standx.com"
       ],
       "red_flags": [
-        "Faux sites de claim probables"
+        "Projet en fermeture"
       ],
       "eligibility": "",
       "sources": [],
@@ -319,9 +314,9 @@
     "aster-stage6": {
       "slug": "aster-stage6",
       "name": "Aster – Claim vesting Stage 6",
-      "chain": "BNB Chain",
+      "chain": "BNB Chain / multi",
       "alive": true,
-      "summary": "Claim du vesting Stage 6, ouvert jusqu'au 04/12 à 12h UTC.",
+      "summary": "Claim du vesting Stage 6 jusqu'au 04/12 à 12h UTC.",
       "potential": 3,
       "effort": 1,
       "risk": 2,
@@ -332,16 +327,16 @@
       "who": "toi",
       "action_url": "https://www.asterdex.com",
       "how_to": [
-        "Ouvrir asterdex.com et vérifier le domaine",
+        "Ouvrir asterdex.com en tapant l'URL toi-même",
         "Connecter ton wallet",
-        "Aller sur la page de claim et signer, sans approve illimité"
+        "Réclamer le vesting sans approve illimité"
       ],
       "steps": [],
       "links": [
         "asterdex.com"
       ],
       "red_flags": [
-        "Faux domaines de claim"
+        "Échéance proche"
       ],
       "eligibility": "",
       "sources": [],
@@ -352,24 +347,24 @@
       "name": "Polymarket – Token POLY (non daté)",
       "chain": "Polygon",
       "alive": true,
-      "summary": "Token POLY évoqué, sans date. Garder une activité normale sur la plateforme.",
+      "summary": "Token POLY évoqué, sans date. Une activité réelle et honnête reste la meilleure piste.",
       "potential": 4,
       "effort": 2,
       "risk": 3,
-      "cost_usd": "~10-50$",
+      "cost_usd": "variable",
       "deadline": "Aucune date",
       "deadline_date": "",
-      "next_action": "Surveiller les annonces officielles.",
+      "next_action": "Rien de plus. Suivre les annonces officielles.",
       "who": "attendre",
-      "action_url": "",
+      "action_url": "https://polymarket.com",
       "how_to": [],
       "steps": [],
       "links": [
         "polymarket.com"
       ],
       "red_flags": [
-        "Pas de calendrier",
-        "Restrictions selon le pays"
+        "Rien de confirmé",
+        "Restrictions selon les pays"
       ],
       "eligibility": "",
       "sources": [],
@@ -380,23 +375,26 @@
       "name": "Arc (L1 de Circle) – Testnet",
       "chain": "Arc testnet",
       "alive": true,
-      "summary": "Testnet du L1 de Circle. Aucun airdrop n'est annoncé.",
-      "potential": 2,
+      "summary": "Testnet du L1 de Circle. Aucun airdrop annoncé.",
+      "potential": 3,
       "effort": 2,
       "risk": 1,
       "cost_usd": "0$",
       "deadline": "Aucun airdrop annoncé",
       "deadline_date": "",
-      "next_action": "Garder en veille. Faire quelques transactions de testnet seulement si tu as le temps.",
-      "who": "attendre",
-      "action_url": "",
-      "how_to": [],
+      "next_action": "Optionnel : quelques transactions testnet avec un seul wallet.",
+      "who": "toi",
+      "action_url": "https://www.arc.network",
+      "how_to": [
+        "Obtenir des fonds de test via le faucet officiel (captcha à toi)",
+        "Faire quelques transferts et swaps testnet"
+      ],
       "steps": [],
       "links": [
         "arc.network"
       ],
       "red_flags": [
-        "Aucun airdrop confirmé"
+        "Aucun token confirmé"
       ],
       "eligibility": "",
       "sources": [],
@@ -407,27 +405,27 @@
       "name": "Grass – Claim USDC Stage 2",
       "chain": "Solana",
       "alive": true,
-      "summary": "Claim USDC Stage 2, ouvert jusqu'au 22/01/2027.",
-      "potential": 2,
+      "summary": "Claim USDC Stage 2 ouvert jusqu'au 22/01/2027.",
+      "potential": 3,
       "effort": 1,
       "risk": 2,
       "cost_usd": "gas",
       "deadline": "22/01/2027 claim",
       "deadline_date": "2027-01-22",
-      "next_action": "Si tu es concerné, réclamer sur le site officiel avant le 22/01/2027.",
+      "next_action": "Réclamer avant le 22/01/2027 si tu es éligible.",
       "who": "toi",
       "action_url": "https://www.grass.io",
       "how_to": [
-        "Ouvrir grass.io et vérifier le domaine",
-        "Connecter le wallet Solana concerné",
-        "Réclamer et signer la transaction"
+        "Ouvrir grass.io en tapant l'URL toi-même",
+        "Connecter ton wallet Solana",
+        "Réclamer sans approve illimité"
       ],
       "steps": [],
       "links": [
         "grass.io"
       ],
       "red_flags": [
-        "Faux claims fréquents"
+        "Faux sites de claim fréquents"
       ],
       "eligibility": "",
       "sources": [],
@@ -438,26 +436,23 @@
       "name": "MetaMask – Rewards (token MASK)",
       "chain": "Multi-chaînes",
       "alive": true,
-      "summary": "Programme Rewards de MetaMask avec un token MASK évoqué, sans date.",
+      "summary": "Programme Rewards de MetaMask, avec un token MASK évoqué. Rien n'est daté.",
       "potential": 4,
       "effort": 2,
-      "risk": 2,
-      "cost_usd": "~5-20$",
+      "risk": 1,
+      "cost_usd": "~0-20$",
       "deadline": "Aucune date",
       "deadline_date": "",
-      "next_action": "Utiliser MetaMask normalement (swaps, perps) avec un seul wallet et surveiller les annonces.",
-      "who": "toi",
+      "next_action": "Utiliser MetaMask normalement (swaps, perps) et suivre les annonces.",
+      "who": "attendre",
       "action_url": "https://metamask.io",
-      "how_to": [
-        "Ouvrir le programme Rewards dans MetaMask",
-        "Faire des swaps réels, sans approve illimité"
-      ],
+      "how_to": [],
       "steps": [],
       "links": [
         "metamask.io"
       ],
       "red_flags": [
-        "Token non confirmé"
+        "Aucune date confirmée"
       ],
       "eligibility": "",
       "sources": [],
