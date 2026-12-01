@@ -1,91 +1,68 @@
-# 🕵️ Sn0opy — compte rendu du 30/11/2026
+# 🕵️ Sn0opy — compte rendu du 01/12/2026
 
-📬 0 mail(s) de newsletters · 🪂 15 airdrops suivis · 🙋 7 à faire toi-même
+📬 1 mail(s) de newsletters · 🪂 15 airdrops suivis · 🙋 4 à faire toi-même
 
 ## 🙋 À toi de jouer
 
-### Extended – Xpoints avant TGE (XTEN) — ⏰ aujourd'hui !
-
-👉 Vérifier aujourd'hui sur le site officiel si le claim est ouvert, puis réclamer si tu es éligible.
-
-1. Ouvrir extended.exchange en tapant l'URL toi-même
-2. Connecter ton wallet habituel et vérifier l'éligibilité
-3. Signer le claim sans approve illimité
-
-🔗 https://extended.exchange
-
-### Aster – Claim vesting Stage 6 — ⏰ dans 4 j
+### Aster – Claim vesting Stage 6 — ⏰ dans 3 j
 
 👉 Réclamer avant le 04/12 à 12h UTC si tu es éligible.
 
-1. Ouvrir asterdex.com en tapant l'URL toi-même
-2. Connecter ton wallet
-3. Réclamer le vesting sans approve illimité
+1. Ouvre asterdex.com via le domaine officiel
+2. Connecte le wallet concerné
+3. Choisis l'option vesting complet du Stage 6
+4. Signe sans approve illimité
 
 🔗 https://www.asterdex.com
 
-### Elysium (L2 HyperEVM) / Ascend – Points — ⏰ dans 22 j
+### Extended – Xpoints avant TGE (XTEN) — ⏰ dans 30 j
 
-👉 Préparer le claim du 22/12, en vérifiant le domaine officiel.
+👉 Si tu as des Xpoints, signe les conditions dans l'app Extended avant le 31/12 à 23h59 UTC.
 
-1. Retrouver le lien officiel via le compte X officiel du projet
-2. Connecter ton wallet et vérifier l'éligibilité
-3. Signer sans approve illimité
+1. Ouvre l'app depuis le domaine officiel extended.exchange
+2. Connecte ton wallet habituel
+3. Signe les conditions (simple signature, pas d'approve illimité)
+4. Vérifie la réception des XTEN
 
-### StandX – Claim DUSD (fermeture) — ⏰ dans 31 j
+🔗 https://extended.exchange
 
-👉 Récupérer tes DUSD avant le 31/12 si tu as un solde.
+### StandX – Claim DUSD (fermeture) — ⏰ dans 30 j
 
-1. Ouvrir standx.com en tapant l'URL toi-même
-2. Connecter ton wallet
-3. Retirer ou réclamer les DUSD
+👉 Si tu as un solde DUSD, le réclamer avant le 31/12 à 8h UTC.
+
+1. Va sur standx.com via le domaine officiel
+2. Connecte le wallet concerné
+3. Lance le claim DUSD et signe sans approve illimité
 
 🔗 https://standx.com
 
-### Grass – Claim USDC Stage 2 — ⏰ dans 53 j
+### Grass – Claim USDC Stage 2 — ⏰ dans 52 j
 
-👉 Réclamer avant le 22/01/2027 si tu es éligible.
+👉 Réclamer l'USDC du Stage 2 avant le 22/01/2027 si tu es éligible.
 
-1. Ouvrir grass.io en tapant l'URL toi-même
-2. Connecter ton wallet Solana
-3. Réclamer sans approve illimité
+1. Va sur grass.io via le domaine officiel
+2. Connecte ton wallet Grass
+3. Vérifie ton éligibilité puis lance le claim
 
 🔗 https://www.grass.io
 
-### Titan Exchange – Points testnet
-
-👉 Utiliser le testnet de temps en temps, sans dépôt réel.
-
-1. Ouvrir le site officiel
-2. Utiliser le mode testnet
-3. Faire quelques swaps testnet avec un seul wallet
-
-🔗 https://titan.exchange
-
-### Arc (L1 de Circle) – Testnet
-
-👉 Optionnel : quelques transactions testnet avec un seul wallet.
-
-1. Obtenir des fonds de test via le faucet officiel (captcha à toi)
-2. Faire quelques transferts et swaps testnet
-
-🔗 https://www.arc.network
-
 ## 📰 Le brief de Sn0opy
 
-- ⚠️ Run allégé : je n'ai pas relancé de recherche web ni consulté les agrégateurs. Les dates viennent de ton suivi, pas d'une revérification en direct. Vérifie-les sur les sites officiels avant d'agir.
-- ⏰ Extended : c'est le dernier jour du claim (30/11). Si tu es éligible, réclame aujourd'hui.
-- ⏰ Aster Stage 6 : claim jusqu'au 04/12 à 12h UTC. C'est la prochaine échéance après Extended.
-- 📅 Elysium/Ascend : claim le 22/12, fin de campagne le 29/12. StandX : claim DUSD jusqu'au 31/12. Grass Stage 2 : claim USDC jusqu'au 22/01/2027.
-- 🕰️ Hyperliquid S2, Polymarket, MetaMask, Arc, Jumper et Variational n'ont aucune date confirmée. On garde un suivi passif et on ne dépense rien.
-- 🧾 Aucun wallet à vérifier n'a été fourni, donc je n'ai pas pu confirmer d'éligibilité aux claims.
-- 💤 Le wallet agent est vide (0 $ sur Arbitrum et Base), donc aucune action on-chain proposée. Aucun nouvel airdrop ajouté ce jour.
+- ⏰ **Aster Stage 6** : le claim vesting complet ferme le **04/12 à 12h UTC**. C'est l'urgence de la semaine, mais tu n'as aucun wallet à vérifier, donc je ne peux pas confirmer ton éligibilité.
+- ✍️ **Extended (XTEN)** : le taux final est d'environ 4,29 XTEN par Xpoint. Si tu as raté le premier lot, signe les conditions dans l'app avant le **31/12 à 23h59 UTC**. La date du 29/11 est dépassée.
+- 📅 **StandX (DUSD)** : le claim reste ouvert jusqu'au 31/12 à 8h UTC. **Grass Stage 2** : claim jusqu'au 22/01/2027.
+- 🕰️ **Variational** : toujours pas de date de TGE. Les points se sont échangés jusqu'à 40 $ en OTC, mais ce n'est pas le prix du TGE. On garde.
+- 🧹 **Galxe ferme** : dernier jour pour rejoindre des campagnes le 05/12, claims jusqu'au 15/12. Nado a terminé son programme de points le 12/11, ses soldes restent bloqués. Je n'ajoute ni l'un ni l'autre.
+- 🙅 **Nouveaux airdrops** : aucun ce jour. Ondo Perps, Delpho, Kaisar et OKX viennent d'une seule newsletter, avec du farming de trading, du contenu ou des nodes. Je n'ai pas pu les recouper sur d'autres sources.
+- 💤 **Wallet agent** : à 0 $ sur Arbitrum et Base. Aucune action on-chain, on ne dépense rien.
+- ⚠️ Je n'ai pas relancé de recherche web ce jour. Les dates viennent de la newsletter du 01/12. Vérifie sur les sites officiels avant de signer quoi que ce soit.
 
 ## ⏰ Échéances sous 30 jours
 
-- **2026-11-30** (aujourd'hui !) — Extended – Xpoints avant TGE (XTEN) : Vérifier aujourd'hui sur le site officiel si le claim est ouvert, puis réclamer si tu es éligible.
-- **2026-12-04** (dans 4 j) — Aster – Claim vesting Stage 6 : Réclamer avant le 04/12 à 12h UTC si tu es éligible.
-- **2026-12-22** (dans 22 j) — Elysium (L2 HyperEVM) / Ascend – Points : Préparer le claim du 22/12, en vérifiant le domaine officiel.
+- **2026-12-04** (dans 3 j) — Aster – Claim vesting Stage 6 : Réclamer avant le 04/12 à 12h UTC si tu es éligible.
+- **2026-12-22** (dans 21 j) — Elysium (L2 HyperEVM) / Ascend – Points : Préparer le claim du 22/12 sur le site officiel, sans approve illimité.
+- **2026-12-31** (dans 30 j) — Extended – Xpoints avant TGE (XTEN) : Si tu as des Xpoints, signe les conditions dans l'app Extended avant le 31/12 à 23h59 UTC.
+- **2026-12-31** (dans 30 j) — StandX – Claim DUSD (fermeture) : Si tu as un solde DUSD, le réclamer avant le 31/12 à 8h UTC.
 
 ## 🤖 Wallet agent
 
