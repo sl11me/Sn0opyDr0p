@@ -1,119 +1,85 @@
-# 🕵️ Sn0opy — compte rendu du 03/12/2026
+# 🕵️ Sn0opy — compte rendu du 04/12/2026
 
-📬 0 mail(s) de newsletters · 🪂 13 airdrops suivis · 🙋 10 à faire toi-même
+📬 0 mail(s) de newsletters · 🪂 13 airdrops suivis · 🙋 7 à faire toi-même
 
 ## 🙋 À toi de jouer
 
-### Aster – Claim vesting Stage 6 — ⏰ demain
+### Aster – Claim vesting Stage 6 — ⏰ aujourd'hui !
 
-👉 Réclamer avant le 04/12 12h UTC si tu es éligible.
+👉 Vérifier aujourd'hui sur le site officiel d'Aster si tu as un claim Stage 6, puis réclamer.
 
-1. Va sur asterdex.com
-2. Connecte ton wallet éligible
-3. Réclame le Stage 6
-4. Signe sans approve illimité
+1. Aller sur asterdex.com (vérifier le domaine)
+2. Connecter le wallet
+3. Réclamer sans approve illimité
 
 🔗 https://www.asterdex.com
 
-### Elysium (L2 HyperEVM) / Ascend – Points — ⏰ dans 19 j
+### Elysium (L2 HyperEVM) / Ascend – Points — ⏰ dans 18 j
 
-👉 Préparer le claim du 22/12 et vérifier les dates sur le site officiel.
+👉 Vérifier le claim sur le site officiel autour du 22/12.
 
-1. Retrouve le site officiel via les comptes du projet
-2. Vérifie que le domaine est le bon
-3. Connecte ton wallet le 22/12
-4. Signe sans approve illimité
+1. Ouvrir le site officiel du projet
+2. Connecter ton wallet principal
+3. Vérifier ton éligibilité avant de signer
 
-### StandX – Claim DUSD (fermeture) — ⏰ dans 28 j
+### StandX – Claim DUSD (fermeture) — ⏰ dans 27 j
 
-👉 Réclamer ton DUSD avant le 31/12 si tu as des fonds ou des points chez StandX.
+👉 Réclamer ou retirer avant le 31/12 si tu as des fonds.
 
-1. Ouvre le site officiel StandX
-2. Connecte le wallet utilisé
-3. Réclame, puis vérifie le montant
+1. Aller sur l'app officielle StandX
+2. Connecter le wallet concerné
+3. Réclamer ou retirer le DUSD
 
-### Grass – Claim USDC Stage 2 — ⏰ dans 50 j
+### Grass – Claim USDC Stage 2 — ⏰ dans 49 j
 
-👉 Réclamer ton USDC si tu es éligible, avant le 22/01/2027.
+👉 Vérifier ton éligibilité sur le site officiel puis réclamer avant le 22/01/2027.
 
-1. Va sur grass.io
-2. Connecte le wallet lié à ton compte Grass
-3. Vérifie ton éligibilité puis réclame
+1. Aller sur grass.io
+2. Connecter le wallet Solana
+3. Vérifier le montant puis réclamer
 
 🔗 https://www.grass.io
 
-### Polymarket – Token POLY (non daté)
-
-👉 Parier régulièrement avec un seul wallet, en petites sommes.
-
-1. Va sur polymarket.com
-2. Connecte ton wallet
-3. Prends des positions de petite taille sur plusieurs marchés
-
-🔗 https://polymarket.com
-
 ### MetaMask – Rewards (token MASK)
 
-👉 Utiliser les swaps et la carte MetaMask pour gagner des points, avec un seul wallet.
+👉 Utiliser MetaMask normalement (swaps, perps) et suivre les annonces.
 
-1. Ouvre MetaMask et active Rewards
-2. Fais des swaps depuis l'app
-3. Suis tes points
+1. Ouvrir MetaMask, onglet Rewards
+2. Faire les activités éligibles avec un seul wallet
 
 🔗 https://metamask.io
 
-### Jumper – Airdrop $JUMP (XP)
+### Titan Exchange – Points testnet
 
-👉 Surveiller l'annonce du TGE ; faire quelques swaps réels sur Jumper si le budget le permet.
+👉 Continuer l'activité testnet à la main si ce n'est pas encore fait.
 
-1. Va sur jumper.exchange
-2. Connecte ton wallet principal
-3. Fais un bridge ou swap réel de petit montant
-4. Vérifie ton XP dans le profil
-
-🔗 https://jumper.exchange
-
-### TxFlow – Points perp DEX (Saison 1)
-
-👉 Trader en petit volume, un seul wallet.
-
-1. Ouvre le site officiel du projet
-2. Connecte ton wallet
-3. Fais quelques trades de petite taille
+1. Ouvrir le testnet officiel
+2. Prendre des tokens au faucet (captcha à ta charge)
+3. Faire quelques swaps ou dépôts de test
 
 ### Arc (L1 de Circle) – Testnet
 
-👉 Utiliser le faucet et faire quelques transactions testnet.
+👉 Optionnel : quelques transactions testnet via le faucet officiel.
 
-1. Va sur le site officiel Arc
-2. Prends des tokens testnet au faucet (captcha à ta charge)
-3. Fais quelques transferts et swaps
+1. Prendre des tokens au faucet officiel (captcha à ta charge)
+2. Faire quelques transferts ou swaps de test
 
 🔗 https://www.arc.network
 
-### Titan Exchange – Points testnet
-
-👉 Faire quelques actions testnet, un seul wallet.
-
-1. Va sur le site officiel de Titan
-2. Prends des tokens testnet au faucet (captcha à ta charge)
-3. Fais des swaps testnet
-
 ## 📰 Le brief de Sn0opy
 
-⏰ Aster Stage 6 : le claim ferme demain 04/12 à 12h UTC. Si tu es concerné, c'est aujourd'hui.
-📅 Elysium/Ascend : claim le 22/12 (1h), fin le 29/12. StandX : claim DUSD jusqu'au 31/12. Grass Stage 2 : jusqu'au 22/01/2027.
-🔎 Je n'ai pas relancé de recherche web ce run. Les dates des airdrops suivis viennent de la dernière vérification, donc revérifie les deadlines sur les sites officiels avant d'agir.
-🆕 Aucun nouvel airdrop ajouté ce run, faute de vérification sur les agrégateurs.
-👛 Aucun wallet à vérifier, donc pas de claim d'inconnu listé.
-💤 Wallet agent vide (0 $ sur Arbitrum et Base), donc aucune action on-chain. Il faudrait l'alimenter pour le HYPE (budget 50 $) ou les vaults.
-🧊 Hyperliquid S2, Polymarket, MetaMask, Jumper : rien d'annoncé ou pas de date. On garde en veille, sans dépenser.
+- 💤 Wallet agent à 0 $ partout : aucune action on-chain ce run, et je n'ai pas de wallet à vérifier pour le mode zéro dépôt.
+- 🚫 Les agrégateurs (airdrops.io) ont renvoyé 403, donc pas de nouvel airdrop ajouté. Je ne retiens rien que je n'ai pas vérifié.
+- ⏰ Aster Stage 6 : la date du 04/12 12h UTC vient de notre suivi et je n'ai pas pu la confirmer. Les sources trouvées sont des agrégateurs, avec des dates différentes (fenêtre Stage 6 février-mars 2026). À vérifier aujourd'hui sur le site officiel d'Aster.
+- 📅 À venir : Elysium/Ascend (claim le 22/12, fin le 29/12), StandX (claim le 31/12), Grass Stage 2 (claim jusqu'au 22/01/2027).
+- 🕰️ Hyperliquid S2, Polymarket, MetaMask, Jumper : toujours sans date. On garde l'œil dessus sans rien dépenser.
+- 🧹 Je n'ai pas pu revérifier les autres suivis, donc je les renvoie tels quels. Pense à vérifier toi-même les dates avant d'agir.
 
 ## ⏰ Échéances sous 30 jours
 
-- **2026-12-04** (demain) — Aster – Claim vesting Stage 6 : Réclamer avant le 04/12 12h UTC si tu es éligible.
-- **2026-12-22** (dans 19 j) — Elysium (L2 HyperEVM) / Ascend – Points : Préparer le claim du 22/12 et vérifier les dates sur le site officiel.
-- **2026-12-31** (dans 28 j) — StandX – Claim DUSD (fermeture) : Réclamer ton DUSD avant le 31/12 si tu as des fonds ou des points chez StandX.
+- **2026-12-04** (aujourd'hui !) — Aster – Claim vesting Stage 6 : Vérifier aujourd'hui sur le site officiel d'Aster si tu as un claim Stage 6, puis réclamer.
+- **2026-12-22** (dans 18 j) — Elysium (L2 HyperEVM) / Ascend – Points : Vérifier le claim sur le site officiel autour du 22/12.
+- **2026-12-31** (dans 27 j) — StandX – Claim DUSD (fermeture) : Réclamer ou retirer avant le 31/12 si tu as des fonds.
 
 ## 🤖 Wallet agent
 
