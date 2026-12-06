@@ -1,93 +1,48 @@
-# 🕵️ Sn0opy — compte rendu du 05/12/2026
+# 🕵️ Sn0opy — compte rendu du 06/12/2026
 
-📬 0 mail(s) de newsletters · 🪂 12 airdrops suivis · 🙋 7 à faire toi-même
+📬 1 mail(s) de newsletters · 🪂 12 airdrops suivis · 🙋 3 à faire toi-même
 
 ## 🙋 À toi de jouer
 
-### Elysium (L2 HyperEVM) / Ascend – Points — ⏰ dans 17 j
+### Elysium (L2 HyperEVM) / Ascend – Points — ⏰ dans 16 j
 
-👉 Préparer le claim du 22/12 et vérifier le domaine officiel avant de signer.
+👉 Se préparer pour le claim du 22/12 et vérifier le domaine officiel avant de signer.
 
-1. Ouvrir le site officiel depuis le compte du projet
-2. Connecter le wallet utilisé pour les points
-3. Vérifier le domaine, signer sans approve illimité
+1. Retrouver le site officiel via les comptes vérifiés du projet
+2. Connecter ton wallet le 22/12
+3. Signer sans approve illimité
 
-### StandX – Claim DUSD (fermeture) — ⏰ dans 26 j
+### StandX – Claim DUSD (fermeture) — ⏰ dans 25 j
 
-👉 Réclamer le DUSD avant le 31/12 8h UTC, et retirer les fonds restants.
+👉 Retirer ou réclamer tes fonds avant le 31/12 à 8h UTC.
 
-1. Aller sur le site officiel standx.com
-2. Connecter le wallet concerné
-3. Vérifier le domaine, puis réclamer et retirer
-4. Ne signer aucun approve illimité
+1. Ouvrir le site officiel de StandX
+2. Connecter ton wallet
+3. Réclamer ou retirer avant la date limite
 
-🔗 https://standx.com
+### Grass – Claim USDC Stage 2 — ⏰ dans 47 j
 
-### Grass – Claim USDC Stage 2 — ⏰ dans 48 j
+👉 Réclamer ton USDC Stage 2 avant le 22/01/2027, si le checker officiel te trouve éligible.
 
-👉 Réclamer sur le site officiel avant le 22/01/2027 si le wallet est éligible.
-
-1. Aller sur le site officiel grass.io
-2. Connecter le wallet Solana
-3. Vérifier l'éligibilité, puis réclamer
+1. Ouvrir grass.io
+2. Vérifier ton éligibilité
+3. Signer sans approve illimité
 
 🔗 https://www.grass.io
 
-### Polymarket – Token POLY (non daté)
-
-👉 Continuer à parier avec un seul compte, sur des marchés variés, et attendre les règles officielles.
-
-1. Utiliser polymarket.com avec un seul compte
-2. Parier sur plusieurs marchés, sans wash trading
-3. Suivre le compte officiel
-
-🔗 https://polymarket.com
-
-### MetaMask – Rewards (token MASK)
-
-👉 Utiliser les swaps et les fonctions de MetaMask normalement pour les points.
-
-1. Ouvrir MetaMask
-2. Activer Rewards
-3. Faire des swaps ou des perps normalement
-
-🔗 https://metamask.io
-
-### Jumper – Airdrop $JUMP (XP)
-
-👉 Continuer à gagner de l'XP avec des bridges utiles et guetter l'annonce officielle du TGE.
-
-1. Aller sur jumper.exchange
-2. Connecter son wallet principal
-3. Faire un bridge ou un swap utile de temps en temps
-4. Vérifier l'XP dans le profil
-
-🔗 https://jumper.exchange
-
-### Arc (L1 de Circle) – Testnet
-
-👉 Faire quelques actions testnet gratuites. Le faucet reste à faire à la main.
-
-1. Ajouter le réseau Arc testnet
-2. Demander des fonds au faucet (captcha à la main)
-3. Faire un transfert et un swap de test
-
-🔗 https://www.arc.network
-
 ## 📰 Le brief de Sn0opy
 
-- 🧘 Run léger : wallet agent à 0 $ sur Arbitrum et Base, donc aucune action on-chain. Je ne dépense rien.
-- ⏰ Le plus pressé : Elysium/Ascend (claim 22/12), StandX (claim DUSD jusqu'au 31/12, 8h UTC) et Grass Stage 2 (claim jusqu'au 22/01/2027).
-- 🎲 Jumper : le token et la vente Legion sont confirmés, mais le TGE et les règles de l'airdrop ne sont pas datés (source MEXC du 10/11). Je continue le XP gratuit.
-- 📈 Polymarket : POLY et airdrop confirmés par le CMO en octobre 2025. Je n'ai trouvé aucune date ni règle officielle. Je garde l'usage normal, sans sybil.
-- 🔍 Je n'ai pas ajouté de nouvel airdrop : je n'ai pas pu vérifier les candidats (Zest jusqu'au 10/12, Xandeum jusqu'au 19/12, Extended XTEN jusqu'au 31/12) sur leurs sites officiels. Je m'en occupe au prochain run.
-- 📭 Aucun wallet à vérifier fourni : je ne liste pas de claims d'inconnus.
-- 🗑️ Hyperliquid S2, MetaMask et Arc restent spéculatifs : on ne dépense rien tant qu'il n'y a pas d'annonce.
+- 🧾 Run allégé : je n'ai pas relancé de recherche web aujourd'hui. Les 11 airdrops suivis gardent leurs dernières données connues et ne sont pas revérifiés en ligne.
+- 💤 Le wallet agent est à 0 $ sur Arbitrum et Base, donc aucune action on-chain. Le budget HYPE de 50 $ reste inutilisé.
+- 👛 Aucun wallet à vérifier en mode zéro dépôt cette fois, donc je ne liste pas de claims d'inconnus (Extended XTEN, Qyro, Zest, etc.).
+- ⏰ Échéances proches parmi les suivis : Elysium/Ascend (claim le 22/12, fin le 29/12), StandX (claim DUSD le 31/12) et Grass Stage 2 (claim le 22/01/2027).
+- 🚨 Newsletter du jour : révoque tes autorisations USDC Unlock sur Base. Sors aussi tes fonds de Mezo (7/12) et de Stargate V2 (8/12), et de ZetaChain avant le snapshot du 10/12. Ces sorties ne sont pas des airdrops.
+- 🧹 Je ne retiens aucun nouvel airdrop : rien n'a été vérifié avec un site officiel et deux sources indépendantes.
 
 ## ⏰ Échéances sous 30 jours
 
-- **2026-12-22** (dans 17 j) — Elysium (L2 HyperEVM) / Ascend – Points : Préparer le claim du 22/12 et vérifier le domaine officiel avant de signer.
-- **2026-12-31** (dans 26 j) — StandX – Claim DUSD (fermeture) : Réclamer le DUSD avant le 31/12 8h UTC, et retirer les fonds restants.
+- **2026-12-22** (dans 16 j) — Elysium (L2 HyperEVM) / Ascend – Points : Se préparer pour le claim du 22/12 et vérifier le domaine officiel avant de signer.
+- **2026-12-31** (dans 25 j) — StandX – Claim DUSD (fermeture) : Retirer ou réclamer tes fonds avant le 31/12 à 8h UTC.
 
 ## 🤖 Wallet agent
 
