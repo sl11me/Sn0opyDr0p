@@ -1,60 +1,48 @@
-# 🕵️ Sn0opy — compte rendu du 08/12/2026
+# 🕵️ Sn0opy — compte rendu du 09/12/2026
 
-📬 0 mail(s) de newsletters · 🪂 12 airdrops suivis · 🙋 4 à faire toi-même
+📬 1 mail(s) de newsletters · 🪂 12 airdrops suivis · 🙋 3 à faire toi-même
 
 ## 🙋 À toi de jouer
 
-### Elysium (L2 HyperEVM) / Ascend – Points — ⏰ dans 14 j
+### Elysium (L2 HyperEVM) / Ascend – Points — ⏰ dans 13 j
 
-👉 Se préparer au claim du 22/12 depuis ton wallet, après vérification du domaine officiel.
+👉 Confirmer les dates sur le site officiel puis réclamer ou finaliser avant le 22/12.
 
-1. Retrouver le site officiel via le compte X vérifié du projet
-2. Connecter ton seul wallet et vérifier ton allocation
-3. Signer le claim sans approve illimité
+1. Ouvrir le site officiel d'Ascend (vérifier le domaine)
+2. Connecter UN seul wallet
+3. Signer sans approve illimité
 
-### StandX – Claim DUSD (fermeture) — ⏰ dans 23 j
+### StandX – Claim DUSD (fermeture) — ⏰ dans 22 j
 
-👉 Réclamer ton DUSD avant le 31/12 si tu es concerné.
+👉 Récupérer ses fonds DUSD avant le 31/12 si on a un solde.
 
-1. Ouvrir le site officiel via le compte X vérifié
-2. Connecter ton wallet et vérifier le solde
-3. Signer le claim sans approve illimité
+1. Aller sur le site officiel de StandX (vérifier le domaine)
+2. Connecter le wallet utilisé
+3. Lancer le claim et signer sans approve illimité
 
-### Grass – Claim USDC Stage 2 — ⏰ dans 45 j
+### Grass – Claim USDC Stage 2 — ⏰ dans 44 j
 
-👉 Vérifier ton éligibilité sur le site officiel puis réclamer avant le 22/01/2027.
+👉 Si tu as participé à Grass, vérifier l'éligibilité sur le site officiel avant le 22/01/2027.
 
-🎯 à vérifier avec le checker officiel
-
-1. Ouvrir getgrass.io depuis un favori
-2. Connecter ton wallet et lire le montant
-3. Signer le claim sans approve illimité
+1. Ouvrir getgrass.io (vérifier le domaine)
+2. Connecter le wallet Grass
+3. Réclamer sans approve illimité
 
 🔗 https://www.getgrass.io
 
-### Arc (L1 de Circle) – Testnet
-
-👉 Faire quelques transactions testnet gratuites (faucet puis transfert).
-
-1. Prendre des tokens test sur le faucet officiel (captcha à ta charge)
-2. Faire un transfert et un swap testnet
-3. Ne signer aucune demande suspecte
-
-🔗 https://www.circle.com/arc
-
 ## 📰 Le brief de Sn0opy
 
-- 🧾 Run allégé : je n'ai pas pu revérifier en direct les 11 airdrops suivis. Les infos viennent de ton suivi et les dates sont à confirmer sur les sites officiels.
-- ⏰ Ça presse : Elysium/Ascend (claim 22/12, fin 29/12), StandX (claim DUSD le 31/12 à 8h UTC) et Grass Stage 2 (claim USDC jusqu'au 22/01/2027).
-- 🕒 Rien de daté pour Hyperliquid S2, Polymarket, MetaMask et Jumper. On les garde en veille sans y mettre d'argent.
-- 🧪 Arc, Titan, Arcus, TxFlow et QFEX : activité légère et gratuite, un seul wallet, sans dépôt.
-- 💤 Wallet agent à 0 $ sur Arbitrum et Base : aucune action proposée, il n'y a rien à placer ni de gas.
-- 📭 Aucun wallet à vérifier fourni, donc je ne liste aucun claim d'inconnus. Aucun nouvel airdrop ajouté, faute de vérification suffisante.
+- 📭 Le seul mail du jour (Airdrop Alert) parle du marché (BTC rebondi à 50K après la peur du quantique) et pousse un lien d'affiliation MEXC. Aucun nouvel airdrop à retenir.
+- ⚠️ Je n'ai pas refait de vérification web ce run : les 12 airdrops suivis sont renvoyés avec les dernières infos connues, à confirmer avant d'agir.
+- ⏰ Le plus pressé : Elysium/Ascend, claim le 22/12 (1h) et fin le 29/12. StandX : claim DUSD le 31/12 à 8h UTC. Grass : claim USDC Stage 2 jusqu'au 22/01/2027.
+- 🧊 Wallet agent vide (0 $ sur Arbitrum et Base) et aucun wallet à vérifier : aucune action on-chain, aucun claim vérifiable.
+- 🕰️ Pistes d'attente, sans date : Hyperliquid S2, Polymarket, MetaMask Rewards, Jumper (TGE T4 2026 non daté, donc bientôt dépassé), Arcus, TxFlow, QFEX.
+- 🚫 On laisse tomber le MEXC sponsorisé et les quêtes d'affiliation.
 
 ## ⏰ Échéances sous 30 jours
 
-- **2026-12-22** (dans 14 j) — Elysium (L2 HyperEVM) / Ascend – Points : Se préparer au claim du 22/12 depuis ton wallet, après vérification du domaine officiel.
-- **2026-12-31** (dans 23 j) — StandX – Claim DUSD (fermeture) : Réclamer ton DUSD avant le 31/12 si tu es concerné.
+- **2026-12-22** (dans 13 j) — Elysium (L2 HyperEVM) / Ascend – Points : Confirmer les dates sur le site officiel puis réclamer ou finaliser avant le 22/12.
+- **2026-12-31** (dans 22 j) — StandX – Claim DUSD (fermeture) : Récupérer ses fonds DUSD avant le 31/12 si on a un solde.
 
 ## 🤖 Wallet agent
 
