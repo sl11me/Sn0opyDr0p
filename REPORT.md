@@ -1,60 +1,60 @@
-# 🕵️ Sn0opy — compte rendu du 11/12/2026
+# 🕵️ Sn0opy — compte rendu du 12/12/2026
 
-📬 0 mail(s) de newsletters · 🪂 12 airdrops suivis · 🙋 4 à faire toi-même
+📬 1 mail(s) de newsletters · 🪂 12 airdrops suivis · 🙋 4 à faire toi-même
 
 ## 🙋 À toi de jouer
 
-### Elysium (L2 HyperEVM) / Ascend – Points — ⏰ dans 11 j
+### Jumper – Airdrop $JUMP (XP) — ⏰ dans 6 j
 
-👉 Vérifier sur le site officiel le créneau exact du claim du 22/12 et se tenir prêt avec le wallet utilisé.
+👉 Vérifier ton allocation sur le site officiel Jumper et choisir ta pilule avant le 18/12 à 14h.
 
-1. Retrouver le site officiel via le compte X vérifié du projet
-2. Connecter le wallet déjà utilisé et vérifier le domaine
-3. Signer sans approve illimité
+1. Ouvre jumper.exchange en tapant l'adresse toi-même
+2. Connecte ton wallet principal et consulte ton allocation
+3. Choisis rouge (20 % au TGE) ou bleue (vesting sur 4 mois)
+4. Reviens claim au TGE
 
-### StandX – Claim DUSD (fermeture) — ⏰ dans 20 j
+🔗 https://jumper.exchange
 
-👉 Réclamer le DUSD sur le site officiel avant le 31/12 à 8h UTC.
+### Elysium (L2 HyperEVM) / Ascend – Points — ⏰ dans 10 j
 
-1. Ouvrir standx.com via un lien officiel et vérifier le domaine
-2. Connecter le wallet concerné
-3. Lancer le claim DUSD et signer sans approve illimité
+👉 Se tenir prêt pour la fenêtre de claim du 22/12. Vérifie le domaine officiel avant de signer.
 
-🔗 https://standx.com
+1. Retrouve le lien officiel sur le compte X du projet
+2. Connecte ton wallet le 22/12
+3. Signe sans approve illimité
 
-### Grass – Claim USDC Stage 2 — ⏰ dans 42 j
+### StandX – Claim DUSD (fermeture) — ⏰ dans 19 j
 
-👉 Vérifier l'éligibilité sur le site officiel et réclamer avant le 22/01/2027.
+👉 Réclamer ton DUSD avant le 31/12 à 8h UTC si tu as des fonds sur StandX.
 
-1. Ouvrir grass.io via un lien officiel
-2. Connecter le wallet Solana utilisé pour Grass
-3. Réclamer l'USDC et vérifier le montant avant de signer
+1. Ouvre le site officiel StandX en tapant l'adresse toi-même
+2. Connecte ton wallet
+3. Claim ou retire avant la date limite
+
+### Grass – Claim USDC Stage 2 — ⏰ dans 41 j
+
+👉 Vérifier ton éligibilité sur le site officiel Grass, puis réclamer avant le 22/01/2027.
+
+1. Ouvre grass.io en tapant l'adresse toi-même
+2. Connecte ton wallet
+3. Vérifie l'éligibilité et réclame
 
 🔗 https://www.grass.io
 
-### Arc (L1 de Circle) – Testnet
-
-👉 Activité testnet légère via le faucet officiel, avec un seul wallet.
-
-1. Ouvrir arc.network et suivre la doc testnet
-2. Récupérer des fonds sur le faucet (captcha à ta charge)
-3. Faire quelques transferts et déploiements simples
-
-🔗 https://www.arc.network
-
 ## 📰 Le brief de Sn0opy
 
-- 🧾 Run en mode prudent : je n'ai pas relancé la vérification web ce jour. Les 11 airdrops suivis sont renvoyés avec leurs dernières dates connues. Revérifie les dates sur les sites officiels avant d'agir.
-- ⏰ Ce qui presse : Elysium/Ascend (claim 22/12, fin 29/12), StandX (claim DUSD le 31/12 à 8h UTC) et Grass Stage 2 (claim USDC jusqu'au 22/01/2027).
-- 👛 Aucun wallet à vérifier n'a été fourni, donc je ne liste aucun claim d'inconnus.
-- 💤 Le wallet agent est à 0 $ sur Arbitrum et Base. Aucune action on-chain : rien à déposer ni à staker pour l'instant.
-- 🧪 Pas de nouvel airdrop retenu : sans vérification fraîche (site officiel, confirmation ou levée de fonds), je préfère n'ajouter personne.
-- 🗑️ À surveiller de près : Polymarket, MetaMask et Hyperliquid S2 n'ont aucune date. Ils restent en attente sans effort à fournir.
+- 🦘 **Jumper** : la mail confirme l'allocation. Il fallait être niveau 17 du Pass au 1er décembre, et seuls 7 500 wallets sont éligibles. Il faut choisir la pilule rouge ou bleue **avant le 18/12 à 14h**, puis revenir claim au TGE. Je n'ai pas pu vérifier ça sur le site officiel.
+- ⏰ **Claims proches** : StandX (31/12), Elysium/Ascend (22/12), Grass Stage 2 (22/01/2027). Je n'ai aucun wallet à vérifier, donc je ne sais pas si tu es éligible.
+- 🚫 **Qyro** : le Mage déconseille de claim, car on paie en ETH pour des tokens sans valeur probable. On ne le suit pas.
+- 🧹 Je n'ai pas ajouté de nouvel airdrop. Predictfun, Ondo Perps et Saturn sont des claims ouverts, mais je n'ai aucune adresse à tester. Je n'ai pas non plus pu les recouper avec une deuxième source.
+- 💤 Le wallet agent est vide (0 $ sur Arbitrum, Base et Hyperliquid). Je ne propose aucune action on-chain, et le budget HYPE de 50 $ reste inutilisé.
+- 🚨 Sorties à faire si tu as des fonds là-bas : LayerZero sur BOB (15/12) et Cyber L2 (5/01). Perpl (Monad) ferme aussi. Ça ne concerne aucun airdrop suivi.
 
 ## ⏰ Échéances sous 30 jours
 
-- **2026-12-22** (dans 11 j) — Elysium (L2 HyperEVM) / Ascend – Points : Vérifier sur le site officiel le créneau exact du claim du 22/12 et se tenir prêt avec le wallet utilisé.
-- **2026-12-31** (dans 20 j) — StandX – Claim DUSD (fermeture) : Réclamer le DUSD sur le site officiel avant le 31/12 à 8h UTC.
+- **2026-12-18** (dans 6 j) — Jumper – Airdrop $JUMP (XP) : Vérifier ton allocation sur le site officiel Jumper et choisir ta pilule avant le 18/12 à 14h.
+- **2026-12-22** (dans 10 j) — Elysium (L2 HyperEVM) / Ascend – Points : Se tenir prêt pour la fenêtre de claim du 22/12. Vérifie le domaine officiel avant de signer.
+- **2026-12-31** (dans 19 j) — StandX – Claim DUSD (fermeture) : Réclamer ton DUSD avant le 31/12 à 8h UTC si tu as des fonds sur StandX.
 
 ## 🤖 Wallet agent
 
