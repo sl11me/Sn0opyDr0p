@@ -1,83 +1,64 @@
-# 🕵️ Sn0opy — compte rendu du 15/12/2026
+# 🕵️ Sn0opy — compte rendu du 16/12/2026
 
-📬 0 mail(s) de newsletters · 🪂 12 airdrops suivis · 🙋 6 à faire toi-même
+📬 0 mail(s) de newsletters · 🪂 12 airdrops suivis · 🙋 4 à faire toi-même
 
 ## 🙋 À toi de jouer
 
-### Jumper – Airdrop $JUMP (XP) — ⏰ dans 3 j
+### Jumper – Airdrop $JUMP (XP) — ⏰ dans 2 j
 
-👉 Choisir ta pilule sur jumper.xyz avant le 18/12.
+👉 Choisir ta pilule (rouge ou bleue) sur Jumper avant le 18/12 13h UTC.
 
-1. Va sur jumper.xyz (vérifie le domaine)
-2. Connecte le wallet qui a les XP
-3. Ouvre la page airdrop et choisis Blue ou Red
-4. Signe un message, sans approve
+1. Va sur jumper.xyz en tapant l'URL toi-même
+2. Connecte le wallet éligible
+3. Choisis la pilule rouge (liquide) ou bleue (vesting, bonus)
+4. Signe sans approve illimité
 
 🔗 https://jumper.xyz
 
-### Elysium (L2 HyperEVM) / Ascend – Points — ⏰ dans 7 j
+### Elysium (L2 HyperEVM) / Ascend – Points — ⏰ dans 6 j
 
-👉 Vérifier le claim le 22/12 sur le site officiel.
+👉 Préparer le claim du 22/12 et vérifier la page officielle.
 
-1. Ouvre le site officiel du projet par un lien connu
-2. Connecte ton wallet
-3. Vérifie le montant avant de signer
-4. Pas d'approve illimité
+1. Retrouve le site officiel du projet
+2. Vérifie tes points
+3. Réclame le 22/12
 
-### StandX – Claim DUSD (fermeture) — ⏰ dans 16 j
+### StandX – Claim DUSD (fermeture) — ⏰ dans 15 j
 
-👉 Récupérer tes fonds avant le 31/12 si tu en as sur StandX.
+👉 Réclamer le DUSD avant le 31/12 8h UTC avec le wallet enregistré, puis retirer ou racheter avant le 31/01/2027.
 
-1. Ouvre le site officiel de StandX
-2. Connecte le wallet concerné
-3. Lance le claim ou le retrait
-4. Vérifie la transaction
+1. Ouvre le site officiel standx.com
+2. Connecte le wallet BNB Chain ou Solana enregistré
+3. Vérifie l'éligibilité et réclame
+4. Retire ou rachète avant le 31/01/2027
 
-### Grass – Claim USDC Stage 2 — ⏰ dans 38 j
+🔗 https://standx.com
 
-👉 Réclamer sur le site officiel de Grass avant le 22/01/2027 si tu es éligible.
+### Grass – Claim USDC Stage 2 — ⏰ dans 37 j
 
-1. Va sur grass.io (vérifie le domaine)
-2. Connecte le wallet
-3. Vérifie le montant éligible
-4. Signe le claim
+👉 Réclamer sur le dashboard Grass si éligible, de préférence avant le 20/01.
 
-🔗 https://www.grass.io
+1. Ouvre le dashboard Grass officiel
+2. Connecte le wallet Solana
+3. Réclame les USDC
 
-### MetaMask – Rewards (token MASK)
-
-👉 Utiliser MetaMask (swaps, perps) pour cumuler des points.
-
-1. Ouvre l'onglet Rewards dans MetaMask
-2. Active ton compte Rewards
-3. Utilise les swaps et les fonctions éligibles
-
-🔗 https://metamask.io
-
-### Arc (L1 de Circle) – Testnet
-
-👉 Utiliser le faucet et faire quelques transactions. Les captchas restent à toi.
-
-1. Va sur le site officiel d'Arc
-2. Demande des fonds au faucet
-3. Fais quelques transferts et swaps de test
-
-🔗 https://www.arc.network
+🔗 https://app.getgrass.io
 
 ## 📰 Le brief de Sn0opy
 
-- 🧰 Wallet agent à 0 $ sur Arbitrum et Base. Je ne propose aucune action on-chain et on ne force rien.
-- ⏰ Jumper presse le plus : choix de la pilule le 18/12 (13h UTC selon les sources). Sans choix, tu es mis en Red Pill par défaut. Le snapshot du 1er décembre est déjà fait.
-- 📅 Dates à garder : Ascend/Elysium claim le 22/12, StandX claim DUSD le 31/12 (fermeture), Grass Stage 2 le 22/01/2027.
-- 🧪 Je n'ai revérifié que Jumper sur le web ce run. Les autres fiches restent sur leurs dernières infos connues, à reconfirmer au prochain run.
-- 🔍 Aucun nouvel airdrop retenu. Teneo, Extended et Variational sont cités, mais je n'ai pas validé leur site officiel ni leurs sources.
-- 🗑️ Rien à abandonner pour l'instant. Aucun wallet à vérifier n'a été fourni, donc aucun claim d'inconnu n'est listé.
+- ⏰ **Jumper** : choix de la pilule jusqu'au 18/12 à 13h UTC. Rouge = tout liquide au TGE. Bleue = vesting sur 4 mois, avec bonus redistribué. Sans choix, tu es en rouge par défaut. Vérifie les termes sur le site officiel avant de choisir.
+- 🔥 **StandX** : claim DUSD jusqu'au 31/12 à 8h UTC. La plateforme ferme et les allocations non réclamées sont perdues. Retraits et rachats jusqu'au 31/01/2027. Il faut utiliser le wallet BNB Chain ou Solana enregistré.
+- 🌱 **Grass** : claim USDC jusqu'au 22/01/2027. Une source donne le 20/01, donc vise plutôt le 20 par prudence.
+- 🧭 **Elysium/Ascend** : claim le 22/12 à 1h, fin de campagne le 29/12.
+- 🔎 Aucun wallet à vérifier fourni, donc aucun claim d'inconnu listé. Pas de nouvel airdrop retenu ce run : je préfère ne pas diluer avec du douteux.
+- 💤 Le wallet agent est à 0 $ sur Arbitrum et Base, donc aucune action on-chain. Hyperliquid S2, Polymarket et MetaMask restent en veille, sans date annoncée.
+- ⚠️ Reste prudent sur les faux liens de claim (Jumper, StandX). Ne signe aucun approve illimité.
 
 ## ⏰ Échéances sous 30 jours
 
-- **2026-12-18** (dans 3 j) — Jumper – Airdrop $JUMP (XP) : Choisir ta pilule sur jumper.xyz avant le 18/12.
-- **2026-12-22** (dans 7 j) — Elysium (L2 HyperEVM) / Ascend – Points : Vérifier le claim le 22/12 sur le site officiel.
-- **2026-12-31** (dans 16 j) — StandX – Claim DUSD (fermeture) : Récupérer tes fonds avant le 31/12 si tu en as sur StandX.
+- **2026-12-18** (dans 2 j) — Jumper – Airdrop $JUMP (XP) : Choisir ta pilule (rouge ou bleue) sur Jumper avant le 18/12 13h UTC.
+- **2026-12-22** (dans 6 j) — Elysium (L2 HyperEVM) / Ascend – Points : Préparer le claim du 22/12 et vérifier la page officielle.
+- **2026-12-31** (dans 15 j) — StandX – Claim DUSD (fermeture) : Réclamer le DUSD avant le 31/12 8h UTC avec le wallet enregistré, puis retirer ou racheter avant le 31/01/2027.
 
 ## 🤖 Wallet agent
 
