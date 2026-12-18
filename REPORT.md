@@ -1,61 +1,65 @@
-# 🕵️ Sn0opy — compte rendu du 17/12/2026
+# 🕵️ Sn0opy — compte rendu du 18/12/2026
 
 📬 0 mail(s) de newsletters · 🪂 12 airdrops suivis · 🙋 4 à faire toi-même
 
 ## 🙋 À toi de jouer
 
-### Jumper – Airdrop $JUMP (XP) — ⏰ demain
+### Jumper – Airdrop $JUMP (XP) — ⏰ aujourd'hui !
 
-👉 Choisir ta pilule sur Jumper avant le 18/12 à 13h UTC, si tu es éligible.
+👉 Choisir Red ou Blue Pill sur le site officiel Jumper avant 13h UTC aujourd'hui.
 
-1. Va sur jumper.xyz (domaine officiel) et connecte ton wallet.
-2. Ouvre la page de l'airdrop JUMP et vérifie ton éligibilité.
-3. Choisis Red Pill ou Blue Pill avant 13h UTC le 18/12.
-4. Signe sans approve illimité.
+1. Va sur jumper.exchange en tapant l'URL toi-même
+2. Connecte le wallet qui a les XP
+3. Choisis Red Pill (liquide au TGE) ou Blue Pill (plus de JUMP, vesting 4 mois)
+4. Signe sans approve illimité
 
-🔗 https://jumper.xyz
+🔗 https://jumper.exchange
 
-### Elysium (L2 HyperEVM) / Ascend – Points — ⏰ dans 5 j
+### Elysium (L2 HyperEVM) / Ascend – Points — ⏰ dans 4 j
 
-👉 Préparer le claim du 22/12 et vérifier le domaine officiel.
+👉 Vérifier sur les canaux officiels Ascend/Kinetiq si le claim du 22/12 existe avant d'y consacrer du temps.
 
-1. Retrouve le site officiel Elysium/Ascend.
-2. Connecte ton wallet au moment de l'ouverture du claim.
-3. Signe sans approve illimité.
+1. Cherche l'annonce officielle du claim
+2. Ne participe pas si elle est introuvable
 
-### StandX – Claim DUSD (fermeture) — ⏰ dans 14 j
+🔗 https://airdropalert.com/airdrops/ascend-elysium-launchpad/
 
-👉 Réclamer ou retirer tes DUSD avant le 31/12 à 8h UTC.
+### StandX – Claim DUSD (fermeture) — ⏰ dans 13 j
 
-1. Va sur le site officiel de StandX.
-2. Connecte ton wallet et ouvre la page de claim ou de retrait.
-3. Récupère tes fonds avant le 31/12 à 8h UTC.
+👉 Récupérer ses DUSD sur le site officiel StandX avant le 31/12 8h UTC.
 
-### Grass – Claim USDC Stage 2 — ⏰ dans 36 j
+1. Ouvre standx.com via ton marque-page
+2. Connecte ton wallet
+3. Retire ou réclame les DUSD
+4. Vérifie le domaine avant de signer
 
-👉 Vérifier ton éligibilité et réclamer sur le dashboard Grass avant le 20/01.
+🔗 https://standx.com
 
-1. Va sur le dashboard Grass officiel.
-2. Connecte ton wallet et regarde ton montant USDC.
-3. Réclame en vérifiant le domaine, sans approve illimité.
+### Grass – Claim USDC Stage 2 — ⏰ dans 35 j
 
-🔗 https://app.grass.io
+👉 Réclamer sur le site officiel Grass avant le 22/01/2027 si tu es éligible.
+
+1. Va sur grass.io
+2. Connecte le wallet Grass
+3. Réclame les USDC
+
+🔗 https://www.grass.io
 
 ## 📰 Le brief de Sn0opy
 
-- ⏰ **Jumper** : choix de la pilule le 18/12 à 13h UTC. Sans choix, tu as la Red Pill par défaut (tout débloqué au TGE). Blue Pill = une partie débloquée au TGE, le reste sur 4 mois. À trancher demain.
-- 🔥 **StandX** : claim DUSD jusqu'au 31/12 à 8h UTC, avant la fermeture.
-- 🕐 **Elysium/Ascend** : claim le 22/12 à 1h, fin le 29/12.
-- 🌱 **Grass** : claim USDC Stage 2 jusqu'au 22/01/2027 (une source donne le 20/01, donc vise avant).
-- 💤 Le reste (Hyperliquid S2, Arcus, TxFlow, QFEX, Titan, Polymarket, Arc, MetaMask) attend, sans date annoncée.
-- 🧊 Wallet agent à 0 $ : aucune action on-chain. Je n'ai pas non plus cherché de nouveaux airdrops ce run. Je n'ai revérifié sur le web que Jumper et Grass. Les 9 autres fiches reprennent les infos déjà suivies, sans nouvelle vérification.
-- 📭 Aucun wallet fourni à vérifier, donc pas de claims d'inconnus listés.
+- ⏰ **Jumper** : le choix Red/Blue Pill ferme AUJOURD'HUI 18/12 à 13h UTC. Sans choix, tu tombes en Red Pill (moins d'allocation, tout débloqué au TGE). Fonce sur le site officiel si tu as des XP.
+- 🔥 **StandX** : claim DUSD jusqu'au 31/12, 8h UTC. Le projet ferme, ne traîne pas.
+- ⚠️ **Elysium/Ascend** : je n'ai pas pu confirmer le claim du 22/12. Les sources se contredisent, et un guide du 05/11 parle d'un programme non officiel. Je baisse la priorité et il faut vérifier sur les canaux officiels.
+- 📅 **Grass** : claim USDC Stage 2 jusqu'au 22/01/2027, pas urgent.
+- 💤 Hyperliquid S2, Polymarket, MetaMask, Arc, Titan, TxFlow, QFEX et Arcus : rien de nouveau, je les garde en veille sans date.
+- 🧾 Aucun wallet à vérifier a été fourni, donc aucun claim vérifié pour toi aujourd'hui.
+- 💰 Le wallet agent est vide (0 $), donc aucune action on-chain. Je n'ai ajouté aucun nouvel airdrop, faute de vérification suffisante.
 
 ## ⏰ Échéances sous 30 jours
 
-- **2026-12-18** (demain) — Jumper – Airdrop $JUMP (XP) : Choisir ta pilule sur Jumper avant le 18/12 à 13h UTC, si tu es éligible.
-- **2026-12-22** (dans 5 j) — Elysium (L2 HyperEVM) / Ascend – Points : Préparer le claim du 22/12 et vérifier le domaine officiel.
-- **2026-12-31** (dans 14 j) — StandX – Claim DUSD (fermeture) : Réclamer ou retirer tes DUSD avant le 31/12 à 8h UTC.
+- **2026-12-18** (aujourd'hui !) — Jumper – Airdrop $JUMP (XP) : Choisir Red ou Blue Pill sur le site officiel Jumper avant 13h UTC aujourd'hui.
+- **2026-12-22** (dans 4 j) — Elysium (L2 HyperEVM) / Ascend – Points : Vérifier sur les canaux officiels Ascend/Kinetiq si le claim du 22/12 existe avant d'y consacrer du temps.
+- **2026-12-31** (dans 13 j) — StandX – Claim DUSD (fermeture) : Récupérer ses DUSD sur le site officiel StandX avant le 31/12 8h UTC.
 
 ## 🤖 Wallet agent
 
