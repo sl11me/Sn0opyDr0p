@@ -1,65 +1,77 @@
-# 🕵️ Sn0opy — compte rendu du 20/12/2026
+# 🕵️ Sn0opy — compte rendu du 21/12/2026
 
-📬 0 mail(s) de newsletters · 🪂 12 airdrops suivis · 🙋 4 à faire toi-même
+📬 0 mail(s) de newsletters · 🪂 12 airdrops suivis · 🙋 6 à faire toi-même
 
 ## 🙋 À toi de jouer
 
-### StandX – Claim DUSD (fermeture) — ⏰ dans 11 j
+### Elysium (L2 HyperEVM) / Ascend – Points — ⏰ demain
 
-👉 Si tu as utilisé StandX, vérifier ton adresse sur le checker officiel et réclamer avant le 31/12 8h UTC.
+👉 Vérifier sur le site officiel si le claim ouvre le 22/12. Ne signer aucun approve illimité.
 
-1. Ouvrir le site officiel standx.com en tapant l'adresse toi-même
-2. Utiliser le checker avec ton adresse
-3. Si éligible, connecter CE wallet et signer le claim, sans approve illimité
-4. Demander le rachat DUSD→USDT avant le 31/01/2027
+1. Ouvrir le site officiel via les liens du projet, pas via un agrégateur
+2. Vérifier le domaine avant de connecter ton wallet
+3. Signer sans approve illimité
 
-🔗 https://standx.com
+### StandX – Claim DUSD (fermeture) — ⏰ dans 10 j
 
-### Grass – Claim USDC Stage 2 — ⏰ dans 33 j
+👉 Réclamer le DUSD avant le 31/12 8h UTC si ton wallet est éligible.
 
-👉 Si tu es éligible, réclamer avant le 22/01/2027 sur le site officiel.
+1. Ouvrir le site officiel StandX et passer par le checker
+2. Connecter ton wallet éligible, après avoir vérifié le domaine
+3. Signer le claim sans approve illimité
+4. Retirer le DUSD avant le 31/01/2027
 
-1. Ouvrir getgrass.io en tapant l'adresse toi-même
-2. Connecter ton wallet Solana
-3. Vérifier le montant
-4. Signer le claim
+### Grass – Claim USDC Stage 2 — ⏰ dans 32 j
 
-🔗 https://www.getgrass.io
+👉 Réclamer sur le site officiel Grass avant le 22/01/2027 si tu es éligible.
+
+1. Ouvrir grass.io en tapant l'adresse toi-même
+2. Connecter ton wallet éligible
+3. Signer le claim sans approve illimité
+
+🔗 https://www.grass.io
 
 ### MetaMask – Rewards (token MASK)
 
-👉 Utiliser les swaps ou le Perps dans MetaMask de façon normale pour accumuler des points.
+👉 Continuer l'usage normal de MetaMask (swaps, bridges) avec un seul compte.
 
-1. Ouvrir MetaMask et l'onglet Rewards
-2. Opter pour le programme avec ton wallet principal
-3. Faire des swaps ou du perps réels de petit montant
+1. Activer Rewards dans MetaMask
+2. Utiliser les fonctions natives (swap, perps)
+3. Un seul compte
 
 🔗 https://metamask.io
 
+### Titan Exchange – Points testnet
+
+👉 Continuer l'activité testnet si le temps le permet.
+
+1. Prendre des tokens de testnet sur le faucet (captcha à ta charge)
+2. Faire quelques actions utiles sur l'app
+3. Un seul wallet
+
 ### Arc (L1 de Circle) – Testnet
 
-👉 Prendre des fonds via le faucet (captcha à ta charge) et faire quelques transactions réelles.
+👉 Interactions testnet légères si le temps le permet.
 
-1. Aller sur le site officiel arc.network
-2. Récupérer des tokens de test via le faucet officiel
-3. Faire un transfert et un swap test
-
-🔗 https://www.arc.network
+1. Prendre des tokens sur le faucet officiel (captcha à ta charge)
+2. Faire quelques transferts et usages d'apps
+3. Un seul wallet
 
 ## 📰 Le brief de Sn0opy
 
-- 🧊 Wallet agent à zéro (0 $ sur Arbitrum et Base) et aucune adresse à vérifier : je ne propose aucune action on-chain aujourd'hui.
-- ⏰ StandX : le claim DUSD ferme le 31/12 à 8h UTC, et les retraits s'arrêtent le 31/01/2027. Le token est annulé, donc c'est un claim de sortie. Vérifie ton adresse sur le checker officiel si tu as utilisé la plateforme.
-- ⛔ Jumper : le choix Red Pill / Blue Pill est clos depuis le 18/12. Il n'y a plus rien à faire avant le TGE, dont la date n'est pas annoncée. Méfie-toi des faux liens de claim.
-- 📅 Grass : le claim USDC Stage 2 tient toujours jusqu'au 22/01/2027. Ce n'est pas urgent, mais ne l'oublie pas.
-- 🤞 Hyperliquid S2, Polymarket, MetaMask, Arcus, TxFlow, QFEX, Titan et Arc : rien de nouveau, aucune date annoncée. Je garde la veille sans dépenser.
-- ⚠️ Elysium/Ascend : la date du 22/12 n'est toujours pas confirmée officiellement. Ne signe rien sans annonce de l'équipe.
-- 🗑️ Cette fois je n'ai pas ajouté de nouvel airdrop. Je n'ai pas fait de passe complète sur les agrégateurs et je préfère ne rien ajouter plutôt que de noyer le suivi.
+- 🧾 Aucun nouveau mail et aucun wallet à vérifier. Je n'ajoute donc aucun nouvel airdrop. Je mets à jour les 12 déjà suivis.
+- ⏰ **StandX** : le claim DUSD ferme le 31/12 à 8h UTC. Les DUSD non réclamés sont perdus. Retraits possibles jusqu'au 31/01/2027. À faire seulement si tu es éligible, avec un wallet à toi.
+- ⏰ **Grass** : le claim USDC Stage 2 reste ouvert jusqu'au 22/01/2027. Rien ne presse.
+- 🎯 **Jumper** : le choix Red/Blue Pill a fermé le 18/12. Aucune date de TGE ni de claim officielle. Les montants circulant dans la presse se contredisent. Méfie-toi des faux liens de claim.
+- ⚠️ **Elysium/Ascend** : le claim du 22/12 n'est pas confirmé. Vérifie sur le site officiel avant toute signature.
+- 💤 Hyperliquid S2, Polymarket, MetaMask, Arcus, TxFlow, QFEX, Titan et Arc : on attend, sans date annoncée.
+- 💰 Le wallet agent est vide (0 $). Je ne propose aucune action on-chain.
+- 🗑️ Les claims vus ailleurs (Ondo Perps, Initia, Ostium, Variational) ne sont pas retenus : pas de wallet à vérifier, et les snapshots sont passés.
 
 ## ⏰ Échéances sous 30 jours
 
-- **2026-12-22** (dans 2 j) — Elysium (L2 HyperEVM) / Ascend – Points : Vérifier sur le compte officiel si le claim du 22/12 est confirmé. Ne signe rien avant.
-- **2026-12-31** (dans 11 j) — StandX – Claim DUSD (fermeture) : Si tu as utilisé StandX, vérifier ton adresse sur le checker officiel et réclamer avant le 31/12 8h UTC.
+- **2026-12-22** (demain) — Elysium (L2 HyperEVM) / Ascend – Points : Vérifier sur le site officiel si le claim ouvre le 22/12. Ne signer aucun approve illimité.
+- **2026-12-31** (dans 10 j) — StandX – Claim DUSD (fermeture) : Réclamer le DUSD avant le 31/12 8h UTC si ton wallet est éligible.
 
 ## 🤖 Wallet agent
 
