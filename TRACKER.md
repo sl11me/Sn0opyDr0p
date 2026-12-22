@@ -1,102 +1,107 @@
-# Tracker airdrops — 2026-12-21
+# Tracker airdrops — 2026-12-22
 
 | Airdrop | Chaîne | Pot. | Effort | Risque | Coût | Deadline | Comptes |
 |---|---|---|---|---|---|---|---|
-| [MetaMask – Rewards (token MASK)](metamask.io) | Multichain | ★★★★ | 2/5 | 1/5 | ~0-30$ | Aucune date | — |
-| [Jumper – Airdrop $JUMP (XP)](jumper.xyz) | Multichain | ★★★★ | 1/5 | 2/5 | 0$ | Choix clos le 18/12, TGE à venir | — |
-| [Polymarket – Token POLY (non daté)](polymarket.com) | Polygon | ★★★★ | 2/5 | 2/5 | ~0-50$ | Aucune date | — |
-| [Arc (L1 de Circle) – Testnet](circle.com) | Arc | ★★★ | 2/5 | 1/5 | 0$ | Aucun airdrop annoncé | — |
-| Titan Exchange – Points testnet | Testnet | ★★★ | 2/5 | 2/5 | 0$ | Pas de fin annoncée | — |
-| [Hyperliquid – 2e airdrop HYPE (spéculatif)](hyperliquid.xyz) | Hyperliquid | ★★★ | 2/5 | 3/5 | ~0-50$ | Aucune annonce | — |
-| Elysium (L2 HyperEVM) / Ascend – Points | HyperEVM | ★★★ | 2/5 | 3/5 | ~0-20$ | 22/12 claim non confirmé | — |
-| Arcus – Points Saison 1 (Robinhood Chain) | Robinhood Chain | ★★★ | 3/5 | 3/5 | ~5-30$ | Fin S1 estimée S1 2027 | — |
-| TxFlow – Points perp DEX (Saison 1) | Perp DEX | ★★★ | 3/5 | 3/5 | ~10-50$ | Fin S1 T1 2027 | — |
-| QFEX – Perp DEX RWA (pré-points) | Perp DEX | ★★★ | 3/5 | 3/5 | ~10-50$ | Saison 0 en cours | — |
-| [StandX – Claim DUSD (fermeture)](standx.com) | Multichain | ★★ | 1/5 | 2/5 | gas seul | 31/12 8h UTC claim | — |
-| [Grass – Claim USDC Stage 2](grass.io) | Solana | ★★ | 1/5 | 2/5 | gas seul | 22/01/2027 claim | — |
+| [MetaMask – Rewards (token MASK)](metamask.io) | Multi-chain | ★★★★ | 2/5 | 2/5 | variable | Aucune date | — |
+| [Polymarket – Token POLY (non daté)](polymarket.com) | Polygon | ★★★★ | 2/5 | 3/5 | variable | Aucune date | — |
+| [Jumper – Airdrop $JUMP (XP)](jumper.xyz) | Multi-chain | ★★★ | 1/5 | 2/5 | 0$ | TGE à venir | — |
+| [StandX – Claim DUSD (fermeture)](standx.com) | Multi-chain | ★★★ | 1/5 | 2/5 | ~0-2$ gas | 31/12 08:00 UTC claim | — |
+| [Grass – Claim USDC Stage 2](grass.io) | Solana | ★★★ | 1/5 | 2/5 | ~0-1$ | 22/01/2027 claim | — |
+| [Arc (L1 de Circle) – Testnet](arc.network) | Arc | ★★★ | 2/5 | 2/5 | ~0$ | Aucun airdrop annoncé | — |
+| [Hyperliquid – 2e airdrop HYPE (spéculatif)](hyperliquid.xyz) | Hyperliquid | ★★★ | 2/5 | 3/5 | 0-50$ | Aucune annonce | — |
+| Arcus – Points Saison 1 (Robinhood Chain) | Robinhood Chain | ★★★ | 2/5 | 3/5 | variable | Fin S1 estimée S1 2027 | — |
+| TxFlow – Points perp DEX (Saison 1) | Multi-chain | ★★★ | 3/5 | 3/5 | variable | Fin S1 T1 2027 | — |
+| QFEX – Perp DEX RWA (pré-points) | Multi-chain | ★★★ | 3/5 | 3/5 | variable | Saison 0 en cours | — |
+| Titan Exchange – Points testnet | Testnet | ★★ | 2/5 | 3/5 | ~0$ | Pas de fin annoncée | — |
+| Elysium (L2 HyperEVM) / Ascend – Points | HyperEVM | ★★ | 2/5 | 4/5 | variable | 22/12 claim non confirmé | — |
 
 ## Détails
 
 ### MetaMask – Rewards (token MASK) (`metamask-rewards`)
 
-Programme Rewards, token MASK sans date.
+Programme Rewards de MetaMask lié à un futur token MASK. Aucune date n'est annoncée.
 
 
-⚠️ Token non confirmé
-
-### Jumper – Airdrop $JUMP (XP) (`jumper`)
-
-Le choix Red/Blue Pill a fermé le 18/12. Le TGE n'a pas de date officielle. Les chiffres d'allocation divergent selon les sources (50 M pour 7 748 utilisateurs, ou 333 M).
-
-
-⚠️ Faux liens de claim probables · Allocation non confirmée officiellement
+⚠️ Pas de date · Pas de snapshot confirmé
 
 ### Polymarket – Token POLY (non daté) (`polymarket`)
 
-Token POLY évoqué, sans date.
+Un token POLY est évoqué, sans date. Garder une activité normale et sans sybil.
 
 
-⚠️ Pas de date
+⚠️ Pas de date · Pas de confirmation officielle de l'airdrop
 
-### Arc (L1 de Circle) – Testnet (`arc-testnet`)
+### Jumper – Airdrop $JUMP (XP) (`jumper`)
 
-Testnet de Circle. Aucun airdrop annoncé.
-
-
-⚠️ Aucun airdrop confirmé
-
-### Titan Exchange – Points testnet (`titan`)
-
-Points via un testnet gratuit. Pas de fin annoncée.
+50M JUMP (5 % de l'offre) alloués à 7 748 top users, distribués au TGE. La date du TGE n'est pas confirmée officiellement. Le choix de la fenêtre est clos depuis le 18/12.
 
 
-⚠️ Aucun airdrop confirmé
-
-### Hyperliquid – 2e airdrop HYPE (spéculatif) (`hyperliquid-s2`)
-
-Piste spéculative d'un second airdrop HYPE. Aucune annonce officielle.
-
-
-⚠️ Aucune annonce officielle · Stake bloqué 1 jour, sortie en 7 jours
-
-### Elysium (L2 HyperEVM) / Ascend – Points (`elysium-ascend`)
-
-Un claim est évoqué pour le 22/12 mais n'est pas confirmé officiellement.
-
-
-⚠️ Date non confirmée · Risque de faux claims
-
-### Arcus – Points Saison 1 (Robinhood Chain) (`arcus`)
-
-Programme de points Saison 1. Fin estimée S1 2027.
-
-
-⚠️ Date de fin estimée, non confirmée
-
-### TxFlow – Points perp DEX (Saison 1) (`txflow`)
-
-Points Saison 1 sur un perp DEX. Fin prévue T1 2027.
-
-
-⚠️ Perp DEX récent
-
-### QFEX – Perp DEX RWA (pré-points) (`qfex`)
-
-Saison 0 de pré-points en cours.
-
-
-⚠️ Pré-points, aucun token confirmé
+⚠️ Les articles d'agrégateurs se contredisent sur le TGE
 
 ### StandX – Claim DUSD (fermeture) (`standx`)
 
-StandX ferme. Le claim DUSD (airdrop de 237 000 utilisateurs) se termine le 31/12 à 8h UTC, et les DUSD non réclamés sont perdus. Retraits et rachats possibles jusqu'au 31/01/2027.
+StandX a abandonné son token et ferme sa plateforme perp. Les utilisateurs éligibles peuvent réclamer du DUSD jusqu'au 31/12 à 08:00 UTC. Après, l'allocation est perdue. Les retraits DUSD s'arrêtent le 31/01/2027.
 
+1. Vérifier l'éligibilité
+2. Claim avant le 31/12
+3. Sortir les fonds
 
-⚠️ Plateforme en fermeture · Phishing probable : ne jamais donner ta seed phrase
+⚠️ Projet en fermeture · Dates d'ouverture contradictoires selon les sources : vérifier sur les canaux officiels
 
 ### Grass – Claim USDC Stage 2 (`grass-stage2`)
 
-Claim USDC Stage 2 ouvert jusqu'au 22/01/2027.
+Claim en USDC pour la bande passante partagée entre 10/2024 et 06/2026. Date limite probable : 22/01/2027, et un site donne le 20/01.
+
+1. Checker
+2. Claim
+
+⚠️ Nombreux faux sites de claim Grass · Date limite incertaine (20 ou 22/01)
+
+### Arc (L1 de Circle) – Testnet (`arc-testnet`)
+
+Testnet de Circle. Aucun airdrop n'est annoncé.
 
 
-⚠️ Faux sites de claim fréquents
+⚠️ Aucun airdrop annoncé
+
+### Hyperliquid – 2e airdrop HYPE (spéculatif) (`hyperliquid-s2`)
+
+Aucune annonce officielle d'un 2e airdrop. C'est de la pure spéculation. Le wallet agent n'a pas de fonds, donc pas de stake.
+
+
+⚠️ Spéculatif · Stake bloqué 1 jour, sortie en 7 jours
+
+### Arcus – Points Saison 1 (Robinhood Chain) (`arcus`)
+
+Programme de points de la saison 1. Fin estimée S1 2027. Je ne l'ai pas revérifié aujourd'hui.
+
+
+⚠️ Non revérifié aujourd'hui
+
+### TxFlow – Points perp DEX (Saison 1) (`txflow`)
+
+Points de la saison 1 d'un perp DEX. Fin prévue au T1 2027. Je ne l'ai pas revérifié aujourd'hui.
+
+
+⚠️ Non revérifié aujourd'hui
+
+### QFEX – Perp DEX RWA (pré-points) (`qfex`)
+
+Pré-points de la saison 0 d'un perp DEX RWA. Je ne l'ai pas revérifié aujourd'hui.
+
+
+⚠️ Non revérifié aujourd'hui
+
+### Titan Exchange – Points testnet (`titan`)
+
+Points sur testnet, sans fin annoncée. Je ne l'ai pas revérifié aujourd'hui.
+
+
+⚠️ Non revérifié aujourd'hui
+
+### Elysium (L2 HyperEVM) / Ascend – Points (`elysium-ascend`)
+
+Un claim était évoqué pour le 22/12, mais il n'est pas confirmé officiellement.
+
+
+⚠️ Claim non confirmé · Risque de faux sites
