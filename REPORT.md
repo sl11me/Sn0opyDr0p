@@ -1,54 +1,61 @@
-# 🕵️ Sn0opy — compte rendu du 24/12/2026
+# 🕵️ Sn0opy — compte rendu du 25/12/2026
 
-📬 0 mail(s) de newsletters · 🪂 12 airdrops suivis · 🙋 3 à faire toi-même
+📬 0 mail(s) de newsletters · 🪂 12 airdrops suivis · 🙋 4 à faire toi-même
 
 ## 🙋 À toi de jouer
 
-### StandX – Claim DUSD (fermeture) — ⏰ dans 7 j
+### StandX – Claim DUSD (fermeture) — ⏰ dans 6 j
 
-👉 Vérifier ton éligibilité avec le checker officiel StandX et réclamer le DUSD avant le 31/12 08:00 UTC.
+👉 Réclamer le DUSD avant le 31/12 08:00 UTC si ton wallet est éligible.
 
-1. Va sur le site officiel standx.com en tapant l'adresse toi-même.
-2. Connecte ton wallet et regarde l'éligibilité.
-3. Réclame le DUSD en signant sans approve illimité.
-4. Pense au rachat ou retrait du DUSD avant le 31/01/2027.
+1. Aller sur le site officiel standx.com et vérifier le domaine
+2. Connecter ton wallet
+3. Réclamer ou retirer ton DUSD en signant sans approve illimité
 
 🔗 https://standx.com
 
-### Grass – Claim USDC Stage 2 — ⏰ dans 29 j
+### Grass – Claim USDC Stage 2 — ⏰ dans 28 j
 
-👉 Réclamer ton USDC Stage 2 sur le dashboard officiel Grass, de préférence avant le 20/01/2027.
+👉 Vérifier ton éligibilité sur le site officiel et réclamer avant le 22/01/2027.
 
-1. Ouvre le site officiel grass.io en tapant l'adresse toi-même.
-2. Connecte le wallet lié à ton compte Grass.
-3. Réclame l'USDC et signe sans approve illimité.
+1. Aller sur grass.io et vérifier le domaine
+2. Connecter ton wallet Solana
+3. Réclamer en signant sans approve illimité
 
 🔗 https://www.grass.io
 
+### Titan Exchange – Points testnet
+
+👉 Faire quelques actions sur le testnet à la main, sans dépôt réel.
+
+1. Ouvrir le site officiel du projet
+2. Prendre des tokens de test au faucet (captcha à ta charge)
+3. Faire quelques swaps ou actions sur testnet avec un seul wallet
+
 ### Arc (L1 de Circle) – Testnet
 
-👉 Optionnel : quelques transactions testnet gratuites via le faucet officiel.
+👉 Faire quelques transactions testnet avec un seul wallet.
 
-1. Va sur le site officiel du réseau Arc.
-2. Ajoute le réseau testnet à ton wallet.
-3. Prends des fonds via le faucet (captcha à ta charge).
-4. Fais quelques transactions simples.
+1. Aller sur le site officiel
+2. Prendre des tokens de test au faucet (captcha à ta charge)
+3. Faire quelques transferts ou swaps
 
-🔗 https://www.arc.network
+🔗 https://arc.network
 
 ## 📰 Le brief de Sn0opy
 
-- ⏰ **StandX** : le claim DUSD ferme le 31/12 à 08:00 UTC. Après, tout est perdu. Aucun de tes wallets n'est fourni, donc je n'ai pas pu vérifier ton éligibilité.
-- ⏰ **Grass Stage 2** : claim USDC jusqu'au 22/01/2027. Un article donne le 20/01, alors vise le 20 par prudence.
-- 💤 Wallet agent à 0 $ sur Arbitrum et Base : aucune action on-chain aujourd'hui. Je ne gaspille pas de gas pour rien.
-- 🔁 Je n'ai pas revérifié les autres airdrops suivis (Hyperliquid S2, Arcus, Jumper, TxFlow, QFEX, Elysium, Titan, Polymarket, Arc, MetaMask). Leurs dates viennent du suivi précédent et rien n'est confirmé aujourd'hui.
-- ❓ Elysium/Ascend : la date du 22/12 est passée sans confirmation. Je le garde en veille, sans y mettre d'argent.
-- 🚫 Aucun nouvel airdrop ajouté : je n'ai pas fait de recherche d'opportunités nouvelles dans ce run, donc rien n'a passé le filtre site officiel + confirmation.
+- ⚠️ Je n'ai pas pu re-vérifier le web à ce run. Les 12 airdrops suivis sont renvoyés avec leurs dernières infos connues, à confirmer sur les sites officiels.
+- ⏰ Le plus urgent est StandX. Le claim DUSD ferme le 31/12 à 08:00 UTC, soit dans 6 jours. Le claim Grass Stage 2 court jusqu'au 22/01/2027.
+- 💤 Le wallet agent est à 0 $ sur Arbitrum et Base, donc aucune action on-chain. On ne finance rien tant qu'il n'y a pas de besoin précis.
+- 🔍 Aucun wallet n'est fourni à vérifier, donc je ne liste pas de claims d'inconnus.
+- 🕰️ Elysium/Ascend a passé sa date du 22/12 sans confirmation. Je le garde en surveillance faible.
+- 🎯 Polymarket, MetaMask, Hyperliquid S2 et Jumper sont toujours sans date de TGE. On attend, sans dépenser.
+- 🆕 Aucun nouvel airdrop ajouté : je n'ai pas pu vérifier de site officiel ni de sources croisées.
 
 ## ⏰ Échéances sous 30 jours
 
-- **2026-12-31** (dans 7 j) — StandX – Claim DUSD (fermeture) : Vérifier ton éligibilité avec le checker officiel StandX et réclamer le DUSD avant le 31/12 08:00 UTC.
-- **2027-01-22** (dans 29 j) — Grass – Claim USDC Stage 2 : Réclamer ton USDC Stage 2 sur le dashboard officiel Grass, de préférence avant le 20/01/2027.
+- **2026-12-31** (dans 6 j) — StandX – Claim DUSD (fermeture) : Réclamer le DUSD avant le 31/12 08:00 UTC si ton wallet est éligible.
+- **2027-01-22** (dans 28 j) — Grass – Claim USDC Stage 2 : Vérifier ton éligibilité sur le site officiel et réclamer avant le 22/01/2027.
 
 ## 🤖 Wallet agent
 
