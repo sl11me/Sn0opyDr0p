@@ -1,52 +1,82 @@
 # 🕵️ Sn0opy — compte rendu du 27/12/2026
 
-📬 0 mail(s) de newsletters · 🪂 12 airdrops suivis · 🙋 2 à faire toi-même
+📬 1 mail(s) de newsletters · 🪂 14 airdrops suivis · 🙋 5 à faire toi-même
 
 ## 🙋 À toi de jouer
 
+### Elysium (L2 HyperEVM) / Ascend – Volta claim — ⏰ dans 2 j
+
+👉 Si tu as utilisé Elysium, réclamer ton Volta avant le 29/12 à 1h, depuis le site officiel.
+
+1. Retrouve le lien officiel via le compte officiel d'Elysium, pas via un lien de newsletter.
+2. Connecte le wallet utilisé sur Elysium et vérifie le domaine.
+3. Signe le claim sans approve illimité.
+
 ### StandX – Claim DUSD (fermeture) — ⏰ dans 4 j
 
-👉 Vérifier l'éligibilité avec le checker officiel StandX et réclamer les DUSD avant le 31/12 08:00 UTC.
+👉 Réclamer tes DUSD avant le 31/12, puis retirer les fonds avant le 31/01.
 
-🎯 à vérifier avec le checker officiel
+1. Ouvre StandX via son site officiel.
+2. Réclame les DUSD restants.
+3. Retire les fonds de la plateforme avant le 31/01.
 
-1. Ouvre le site officiel standx.com en tapant l'adresse toi-même
-2. Connecte ton wallet de trading StandX et regarde si tu es éligible
-3. Signe le claim sans approve illimité
-4. Redeem les DUSD avant le 31/01/2027
+### Variational (VAR) – Points avant TGE — ⏰ dans 11 j
 
-🔗 https://standx.com
+👉 Signer dans Omni avant le 7/01 à 1h pour recevoir les VAR au TGE. Dernier délai : le 27/02.
+
+1. Va sur le site officiel de Variational et vérifie le domaine.
+2. Connecte ton wallet unique et signe le message (pas d'approve).
+3. Trade avec modération avant le 15/01 si le coût par point est rentable.
+
+🔗 https://omni.variational.io
 
 ### Grass – Claim USDC Stage 2 — ⏰ dans 26 j
 
-👉 Si tu as été actif sur Grass, réclame sur le dashboard officiel avant le 22/01/2027.
+👉 Réclamer avant le 22/01/2027 si tu es éligible, via le site officiel.
 
-🎯 à vérifier avec le checker officiel
+1. Va sur le site officiel de Grass.
+2. Connecte ton wallet et vérifie ton éligibilité.
+3. Signe le claim.
 
-1. Ouvre le dashboard Grass officiel
-2. Connecte ton wallet Grass
-3. Consulte ton montant USDC et réclame-le
+🔗 https://www.grass.io
 
-🔗 https://app.grass.io
+### Ink (Kraken) – Token INK
+
+👉 Suivre l'annonce du snapshot. La campagne dure encore jusqu'à ~3 mois.
+
+1. Va sur le site officiel d'Ink.
+2. Utilise un seul wallet : bridge, DeFi (Tydro, Nado) et activité réelle.
+3. Évite les approves illimités.
+
+🔗 https://inkonchain.com
 
 ## 📰 Le brief de Sn0opy
 
-- ⏰ **StandX** : le claim DUSD ferme le 31/12 à 08:00 UTC, soit dans 4 jours. Sans claim, l'allocation est brûlée. Retraits et rachats possibles jusqu'au 31/01/2027. Aucun wallet à vérifier n'a été fourni, donc je ne peux pas confirmer ton éligibilité.
-- 🌱 **Grass Stage 2** : le claim USDC reste ouvert jusqu'au 22/01/2027, ou jusqu'à épuisement des allocations. Les sources sont surtout des agrégateurs, donc vérifie la date sur le dashboard officiel.
-- 💤 Le wallet agent est vide (0 $ sur Arbitrum et Base). Je ne propose aucune action on-chain. Le budget HYPE de 50 $ reste inutilisé.
-- 📭 Aucun wallet à vérifier n'a été fourni, donc le mode zéro dépôt n'a rien confirmé. Je n'ai pas ajouté de nouvel airdrop ce jour, faute de vérification solide.
-- 🔁 Les 9 autres airdrops suivis (Hyperliquid S2, Arcus, Jumper, TxFlow, QFEX, Elysium, Titan, Polymarket, MetaMask) et Arc testnet sont conservés. Je ne les ai pas revérifiés un par un aujourd'hui, et aucune date nouvelle ne ressort.
-- ❓ **Elysium/Ascend** : la date du 22/12 est passée sans confirmation. Je le garde en veille, à lâcher si rien ne bouge en janvier.
+- ⏰ Le plus urgent : Elysium/Volta est claimable depuis le 22 et ferme le 29/12 à 1h. StandX ferme le 31/12 vers 9h (tes DUSD sont perdus après). Ondo Perps ferme le 28/12 à 14h30, mais je n'ai pas de wallet à vérifier, donc je ne le suis pas.
+- 🟣 Variational (VAR) a une date : TGE le 20/01 sur Arc. Dernière distribution de points le 15/01 et 32 % du supply va à l'airdrop. Je l'ajoute. Les points des sybils sont renvoyés à la fondation, donc un seul wallet.
+- 🐙 Ink : la preview du token annonce 1B de supply et un lancement au Q1 2027. La répartition des 50 % écosystème n'est pas claire. Je l'ajoute avec un risque moyen.
+- 🦘 Jumper : le TGE passe au Q1 2027, sans date. Rien à faire, et l'enthousiasme baisse.
+- 🧩 Arcus a ouvert ses options en alpha privée, avec une ouverture élargie annoncée « soon ». C'est à surveiller.
+- 🧊 Wallet agent à 0 $ sur Arbitrum et Base : aucune action on-chain ce run. Je ne dépose rien juste pour faire de l'activité.
+- 🚨 Sécurité : révoque l'autorisation de Butter Network Router V3 sur revoke.cash si tu l'as déjà utilisé. Ne redépose rien chez DexFi. Les apps Velocity, DeFiTuna, Cielo, Perpl et Cyber ferment : retire tes fonds avant leurs dates.
+- ⚠️ Je n'ai pas fait de recherche web ce run. Les mises à jour viennent de la newsletter du jour. Les autres airdrops suivis sont conservés tels quels et restent à revérifier.
 
 ## ⏰ Échéances sous 30 jours
 
-- **2026-12-31** (dans 4 j) — StandX – Claim DUSD (fermeture) : Vérifier l'éligibilité avec le checker officiel StandX et réclamer les DUSD avant le 31/12 08:00 UTC.
-- **2027-01-22** (dans 26 j) — Grass – Claim USDC Stage 2 : Si tu as été actif sur Grass, réclame sur le dashboard officiel avant le 22/01/2027.
+- **2026-12-29** (dans 2 j) — Elysium (L2 HyperEVM) / Ascend – Volta claim : Si tu as utilisé Elysium, réclamer ton Volta avant le 29/12 à 1h, depuis le site officiel.
+- **2026-12-31** (dans 4 j) — StandX – Claim DUSD (fermeture) : Réclamer tes DUSD avant le 31/12, puis retirer les fonds avant le 31/01.
+- **2027-01-07** (dans 11 j) — Variational (VAR) – Points avant TGE : Signer dans Omni avant le 7/01 à 1h pour recevoir les VAR au TGE. Dernier délai : le 27/02.
+- **2027-01-22** (dans 26 j) — Grass – Claim USDC Stage 2 : Réclamer avant le 22/01/2027 si tu es éligible, via le site officiel.
 
 ## 🤖 Wallet agent
 
 `0x50F3347425617069E61a9A27Cbb8d645d19996f8` — arbitrum : 0.0 ETH + 0.0 USDC (~0.0$) · base : 0.0 ETH + 0.0 USDC (~0.0$)
 
 - 😴 aucune action aujourd'hui
+
+## 🆕 Nouveaux
+
+- Variational (VAR) – Points avant TGE (⭐⭐⭐⭐, risque 3/5) : Signer dans Omni avant le 7/01 à 1h pour recevoir les VAR au TGE. Dernier délai : le 27/02.
+- Ink (Kraken) – Token INK (⭐⭐⭐⭐, risque 3/5) : Suivre l'annonce du snapshot. La campagne dure encore jusqu'à ~3 mois.
 
 📋 Tout le détail : https://github.com/sl11me/Sn0opyDr0p/blob/main/TRACKER.md
