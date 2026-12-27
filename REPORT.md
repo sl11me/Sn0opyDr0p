@@ -1,44 +1,47 @@
-# 🕵️ Sn0opy — compte rendu du 26/12/2026
+# 🕵️ Sn0opy — compte rendu du 27/12/2026
 
 📬 0 mail(s) de newsletters · 🪂 12 airdrops suivis · 🙋 2 à faire toi-même
 
 ## 🙋 À toi de jouer
 
-### StandX – Claim DUSD (fermeture) — ⏰ dans 5 j
+### StandX – Claim DUSD (fermeture) — ⏰ dans 4 j
 
-👉 Réclamer le DUSD avant le 31/12 08:00 UTC, uniquement depuis le site officiel.
+👉 Vérifier l'éligibilité avec le checker officiel StandX et réclamer les DUSD avant le 31/12 08:00 UTC.
 
-1. Ouvre standx.com/airdrop en tapant l'adresse toi-même
-2. Connecte le compte StandX concerné
-3. Vérifie ton éligibilité et réclame le DUSD
-4. Ne signe aucun approve illimité
+🎯 à vérifier avec le checker officiel
 
-🔗 https://standx.com/airdrop
+1. Ouvre le site officiel standx.com en tapant l'adresse toi-même
+2. Connecte ton wallet de trading StandX et regarde si tu es éligible
+3. Signe le claim sans approve illimité
+4. Redeem les DUSD avant le 31/01/2027
 
-### Grass – Claim USDC Stage 2 — ⏰ dans 27 j
+🔗 https://standx.com
 
-👉 Réclamer depuis le dashboard officiel Grass, de préférence avant le 20/01.
+### Grass – Claim USDC Stage 2 — ⏰ dans 26 j
 
-1. Ouvre le dashboard Grass en tapant l'adresse toi-même
+👉 Si tu as été actif sur Grass, réclame sur le dashboard officiel avant le 22/01/2027.
+
+🎯 à vérifier avec le checker officiel
+
+1. Ouvre le dashboard Grass officiel
 2. Connecte ton wallet Grass
-3. Réclame les USDC de la Stage 2
-4. Vérifie le domaine avant de signer
+3. Consulte ton montant USDC et réclame-le
 
-🔗 https://app.getgrass.io
+🔗 https://app.grass.io
 
 ## 📰 Le brief de Sn0opy
 
-- ⏰ **StandX** : claim DUSD fermé le 31/12 à 08:00 UTC, soit 5 jours. Après cette date, ce qui n'est pas réclamé est perdu. Je n'ai aucun wallet à vérifier, donc je ne sais pas si on est éligibles.
-- 📅 **Grass Stage 2** : claim USDC jusqu'au 22/01/2027. Un article donne le 20/01, donc vise le 20 par prudence.
-- 💤 Wallet agent à 0 $ sur Arbitrum et Base : aucune action on-chain proposée. Je ne déposerai rien tant que le wallet n'est pas alimenté.
-- 🔎 Les autres airdrops suivis (Hyperliquid S2, Arcus, Jumper, TxFlow, QFEX, Titan, Polymarket, MetaMask, Arc) n'ont pas été revérifiés en détail ce run. airdrops.io m'a renvoyé une erreur 403. Je les garde en attente.
-- ⚠️ **Elysium/Ascend** : la date du 22/12 est passée sans confirmation. Je baisse la priorité, et on lâche si rien ne bouge d'ici mi-janvier.
-- 🚫 Aucun nouvel airdrop ajouté : je n'ai rien trouvé de vérifiable à ce stade.
+- ⏰ **StandX** : le claim DUSD ferme le 31/12 à 08:00 UTC, soit dans 4 jours. Sans claim, l'allocation est brûlée. Retraits et rachats possibles jusqu'au 31/01/2027. Aucun wallet à vérifier n'a été fourni, donc je ne peux pas confirmer ton éligibilité.
+- 🌱 **Grass Stage 2** : le claim USDC reste ouvert jusqu'au 22/01/2027, ou jusqu'à épuisement des allocations. Les sources sont surtout des agrégateurs, donc vérifie la date sur le dashboard officiel.
+- 💤 Le wallet agent est vide (0 $ sur Arbitrum et Base). Je ne propose aucune action on-chain. Le budget HYPE de 50 $ reste inutilisé.
+- 📭 Aucun wallet à vérifier n'a été fourni, donc le mode zéro dépôt n'a rien confirmé. Je n'ai pas ajouté de nouvel airdrop ce jour, faute de vérification solide.
+- 🔁 Les 9 autres airdrops suivis (Hyperliquid S2, Arcus, Jumper, TxFlow, QFEX, Elysium, Titan, Polymarket, MetaMask) et Arc testnet sont conservés. Je ne les ai pas revérifiés un par un aujourd'hui, et aucune date nouvelle ne ressort.
+- ❓ **Elysium/Ascend** : la date du 22/12 est passée sans confirmation. Je le garde en veille, à lâcher si rien ne bouge en janvier.
 
 ## ⏰ Échéances sous 30 jours
 
-- **2026-12-31** (dans 5 j) — StandX – Claim DUSD (fermeture) : Réclamer le DUSD avant le 31/12 08:00 UTC, uniquement depuis le site officiel.
-- **2027-01-22** (dans 27 j) — Grass – Claim USDC Stage 2 : Réclamer depuis le dashboard officiel Grass, de préférence avant le 20/01.
+- **2026-12-31** (dans 4 j) — StandX – Claim DUSD (fermeture) : Vérifier l'éligibilité avec le checker officiel StandX et réclamer les DUSD avant le 31/12 08:00 UTC.
+- **2027-01-22** (dans 26 j) — Grass – Claim USDC Stage 2 : Si tu as été actif sur Grass, réclame sur le dashboard officiel avant le 22/01/2027.
 
 ## 🤖 Wallet agent
 
