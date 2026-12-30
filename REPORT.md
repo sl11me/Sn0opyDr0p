@@ -1,119 +1,116 @@
-# 🕵️ Sn0opy — compte rendu du 29/12/2026
+# 🕵️ Sn0opy — compte rendu du 30/12/2026
 
 📬 0 mail(s) de newsletters · 🪂 13 airdrops suivis · 🙋 10 à faire toi-même
 
 ## 🙋 À toi de jouer
 
-### StandX – Claim DUSD (fermeture) — ⏰ dans 2 j
+### StandX – Claim DUSD (fermeture) — ⏰ demain
 
-👉 Réclamer ou retirer tes DUSD avant le 31/12 à 09:00 sur le site officiel.
+👉 Réclamer ton DUSD avant le 31/12 09:00 si tu as des fonds sur StandX.
 
-1. Aller sur le site officiel StandX en tapant l'URL toi-même
-2. Connecter le wallet concerné
-3. Réclamer ou retirer le DUSD
-4. Signer sans approve illimité
+1. Ouvrir le site officiel de StandX (domaine à vérifier)
+2. Connecter le wallet utilisé
+3. Réclamer ou retirer, sans approve illimité
 
-### Variational (VAR) – Points avant TGE — ⏰ dans 17 j
+### Variational (VAR) – Points avant TGE — ⏰ dans 16 j
 
-👉 Faire du volume modéré avant le 15/01 et vérifier tes points.
+👉 Faire ton volume avant le 15/01, puis surveiller l'annonce du claim.
 
 1. Aller sur variational.io
-2. Connecter le wallet
-3. Faire quelques trades
-4. Contrôler les points
+2. Connecter ton wallet
+3. Trader à petit volume avant le 15/01
 
 🔗 https://variational.io
 
-### Grass – Claim USDC Stage 2 — ⏰ dans 24 j
+### Grass – Claim USDC Stage 2 — ⏰ dans 23 j
 
-👉 Vérifier ton éligibilité sur le site officiel et réclamer avant le 22/01.
+👉 Réclamer sur le site officiel de Grass si ton wallet est éligible, avant le 22/01.
 
-1. Aller sur grass.io (domaine officiel)
-2. Connecter le wallet
-3. Vérifier le montant
-4. Réclamer et signer sans approve illimité
+1. Aller sur le site officiel de Grass
+2. Connecter le wallet concerné
+3. Vérifier le montant, puis signer sans approve illimité
 
 🔗 https://www.grass.io
 
 ### Jumper – Airdrop $JUMP (XP)
 
-👉 Faire quelques swaps ou bridges réels sur Jumper pour accumuler de l'XP, sans spam.
+👉 Faire quelques bridges/swaps via Jumper pour garder l'XP actif.
 
 1. Aller sur jumper.exchange
 2. Connecter ton wallet
-3. Faire un bridge ou un swap utile
-4. Regarder l'XP dans le profil
+3. Faire un bridge ou un swap, puis suivre l'XP
 
 🔗 https://jumper.exchange
 
+### Polymarket – Token POLY (non daté)
+
+👉 Trader ou parier régulièrement sur plusieurs marchés, sur un seul compte.
+
+1. Aller sur polymarket.com
+2. Utiliser un seul compte
+3. Parier sur plusieurs marchés au fil des semaines
+
+🔗 https://polymarket.com
+
 ### MetaMask – Rewards (token MASK)
 
-👉 Utiliser les swaps, perps et cartes MetaMask de façon naturelle pour cumuler des points.
+👉 Utiliser les swaps, perps et la carte MetaMask pour cumuler des points.
 
-1. Ouvrir MetaMask, onglet Rewards
-2. Activer le programme
-3. Faire des swaps réels
+1. Ouvrir MetaMask et la section Rewards
+2. Faire des swaps via MetaMask
+3. Suivre les points
 
 🔗 https://metamask.io
 
+### Ink (Kraken) – Token INK
+
+👉 Garder une activité régulière sur Ink et suivre les annonces officielles.
+
+1. Bridger un peu d'ETH vers Ink
+2. Utiliser quelques dApps
+3. Garder un seul wallet
+
+🔗 https://inkonchain.com
+
 ### Arcus – Points Saison 1 (Robinhood Chain)
 
-👉 Continuer l'activité régulière avec un seul wallet. Vérifier le site officiel pour la date de fin.
+👉 Continuer l'activité régulière sur Arcus, à vérifier sur le site officiel.
 
-1. Ouvrir le site officiel du projet
-2. Connecter ton wallet
-3. Faire les actions de la saison
-4. Contrôler tes points
+1. Ouvrir le site officiel d'Arcus
+2. Connecter un seul wallet
+3. Faire les actions qui rapportent des points
 
 ### TxFlow – Points perp DEX (Saison 1)
 
-👉 Trader un peu en volume modéré, avec un risque maîtrisé.
+👉 Vérifier le site officiel et trader modestement si tu souhaites continuer.
 
-1. Vérifier le site officiel
-2. Connecter ton wallet
-3. Faire quelques trades à faible levier
-
-### QFEX – Perp DEX RWA (pré-points)
-
-👉 Trader un peu en volume modéré.
-
-1. Vérifier le site officiel
-2. Connecter ton wallet
-3. Faire quelques trades à faible levier
+1. Ouvrir le site officiel de TxFlow
+2. Connecter un seul wallet
+3. Faire quelques trades à petit volume
 
 ### Arc (L1 de Circle) – Testnet
 
-👉 Faire quelques transactions testnet gratuites.
+👉 Utiliser le testnet gratuitement via le faucet officiel (captcha à ta charge).
 
-1. Ajouter le réseau Arc testnet
-2. Récupérer des fonds au faucet (captcha à ta charge)
-3. Faire quelques transferts ou swaps
-
-🔗 https://www.circle.com/arc
-
-### Titan Exchange – Points testnet
-
-👉 Faire quelques actions testnet utiles si tu as le temps.
-
-1. Ouvrir le site officiel
-2. Récupérer des tokens de test au faucet
-3. Faire les actions proposées
+1. Prendre des fonds de test via le faucet officiel de Circle
+2. Faire quelques transferts et déploiements simples
+3. Garder un seul wallet
 
 ## 📰 Le brief de Sn0opy
 
-- ⚠️ Je n'ai pas pu refaire la vérification web ce run. Les 13 airdrops suivis sont repris avec leurs dernières dates connues, et je n'ajoute aucun nouvel airdrop faute de source vérifiée.
-- ⏰ StandX : le claim DUSD ferme le 31/12 à 09:00. C'est dans 2 jours, donc à faire en priorité si tu as des points.
-- 🪦 Elysium/Ascend : la fenêtre de claim s'est terminée le 29/12 à 01:00. Je le passe en clos.
-- 📅 Variational : points jusqu'au 15/01, TGE le 20/01. Grass : claim USDC Stage 2 jusqu'au 22/01/2027.
-- 🔭 Jumper, Ink et Arcus : le TGE ou la fin de saison est annoncé pour le T1 2027. Rien à faire de plus pour l'instant à part garder une activité régulière.
-- 💤 Le wallet agent est vide (0 $ sur Arbitrum et Base), donc je ne propose aucune action on-chain. Pas de dépôt à gaspiller.
-- 🧾 Aucun wallet à vérifier n'a été fourni, donc le mode zéro dépôt ne sort aucun claim.
+- ⏰ **StandX** : le claim DUSD ferme demain 31/12 à 09:00. Je n'ai aucun wallet à vérifier, donc je ne peux pas confirmer ton éligibilité. Si tu as utilisé StandX, vérifie ce soir.
+- 🌿 **Grass** : le claim USDC Stage 2 reste ouvert jusqu'au 22/01/2027. Passe par le site officiel uniquement.
+- 🗓️ **Variational** : les points s'arrêtent le 15/01 et le TGE est prévu le 20/01. C'est le prochain gros rendez-vous.
+- 🔭 **Jumper, Ink et Arcus** : le TGE ou la fin de saison est attendu au T1 2027. On continue l'activité normale et on ne force rien.
+- 💤 **Hyperliquid S2, Polymarket, MetaMask et Arc** : toujours aucune date ni annonce officielle. On reste en veille.
+- 💸 Le wallet agent est vide (0 $ sur Arbitrum et Base), donc aucune action on-chain aujourd'hui. Les actions sont à 0.
+- ⚠️ Je n'ai fait aucune recherche web ce run. Les statuts viennent du suivi existant, à revérifier sur les sites officiels. Je n'ajoute aucun nouvel airdrop faute de vérification.
 
 ## ⏰ Échéances sous 30 jours
 
-- **2026-12-31** (dans 2 j) — StandX – Claim DUSD (fermeture) : Réclamer ou retirer tes DUSD avant le 31/12 à 09:00 sur le site officiel.
-- **2027-01-15** (dans 17 j) — Variational (VAR) – Points avant TGE : Faire du volume modéré avant le 15/01 et vérifier tes points.
-- **2027-01-22** (dans 24 j) — Grass – Claim USDC Stage 2 : Vérifier ton éligibilité sur le site officiel et réclamer avant le 22/01.
+- **2026-12-31** (demain) — StandX – Claim DUSD (fermeture) : Réclamer ton DUSD avant le 31/12 09:00 si tu as des fonds sur StandX.
+- **2027-01-15** (dans 16 j) — Variational (VAR) – Points avant TGE : Faire ton volume avant le 15/01, puis surveiller l'annonce du claim.
+- **2027-01-22** (dans 23 j) — Grass – Claim USDC Stage 2 : Réclamer sur le site officiel de Grass si ton wallet est éligible, avant le 22/01.
 
 ## 🤖 Wallet agent
 
