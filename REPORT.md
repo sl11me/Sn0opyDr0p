@@ -1,77 +1,88 @@
-# 🕵️ Sn0opy — compte rendu du 30/12/2026
+# 🕵️ Sn0opy — compte rendu du 31/12/2026
 
-📬 1 mail(s) de newsletters · 🪂 13 airdrops suivis · 🙋 5 à faire toi-même
+📬 0 mail(s) de newsletters · 🪂 12 airdrops suivis · 🙋 6 à faire toi-même
 
 ## 🙋 À toi de jouer
 
-### StandX – Claim DUSD (fermeture) — ⏰ demain
+### Variational (VAR) – Points avant TGE — ⏰ dans 15 j
 
-👉 Réclamer ou retirer tes DUSD avant le 31/12 à 09:00, si tu en as.
+👉 Vérifier tes points avant le 15/01 et préparer le claim du 20/01.
 
-1. Aller sur standx.com (domaine officiel)
-2. Connecter ton wallet
-3. Réclamer ou retirer le solde DUSD
-4. Ne signer aucun approve illimité
-
-🔗 https://standx.com
-
-### Variational (VAR) – Points avant TGE — ⏰ dans 16 j
-
-👉 Finir l'activité avant le 15/01 et préparer le claim du 20/01.
-
-1. Aller sur le site officiel Variational
-2. Vérifier tes points
-3. Faire du volume modéré avant le 15/01
-4. Se tenir prêt pour le claim
+1. Ouvre le site officiel de Variational et vérifie le domaine.
+2. Consulte tes points avec ton wallet unique.
+3. Fais un peu de volume avant le 15/01 si tu le souhaites, sans excès.
+4. Au TGE, ne signe que sur le domaine officiel.
 
 🔗 https://omni.variational.io
 
-### Grass – Claim USDC Stage 2 — ⏰ dans 23 j
+### Grass – Claim USDC Stage 2 — ⏰ dans 22 j
 
-👉 Vérifier l'éligibilité sur le site officiel de Grass et réclamer avant le 22/01.
+👉 Vérifier ton éligibilité sur le site officiel et réclamer avant le 22/01 si éligible.
 
-1. Aller sur grass.io (domaine officiel)
-2. Connecter ton wallet Solana
-3. Vérifier le montant éligible
-4. Signer le claim, sans approve illimité
+1. Va sur grass.io et vérifie le domaine.
+2. Connecte ton wallet, un seul.
+3. Consulte l'éligibilité.
+4. Signe le claim, sans approve illimité.
 
 🔗 https://www.grass.io
 
 ### MetaMask – Rewards (token MASK)
 
-👉 Utiliser les swaps et les perps MetaMask pour gagner des points, puis surveiller l'annonce.
+👉 Utiliser les swaps et les fonctions de MetaMask normalement, avec un seul wallet.
 
-1. Ouvrir MetaMask et rejoindre Rewards
-2. Faire quelques swaps dans l'app
-3. Suivre les points dans l'onglet Rewards
+1. Ouvre MetaMask et la section Rewards.
+2. Active le programme avec ton compte principal.
+3. Fais des swaps ou des activités éligibles.
 
 🔗 https://metamask.io
 
+### Ink (Kraken) – Token INK
+
+👉 Garder une activité régulière sur Ink et surveiller l'annonce du snapshot.
+
+1. Bridge un peu d'ETH vers Ink via le bridge officiel.
+2. Utilise quelques dApps de l'écosystème.
+3. Surveille les annonces officielles.
+
+🔗 https://inkonchain.com
+
 ### Jumper – Airdrop $JUMP (XP)
 
-👉 Faire quelques swaps ou bridges réels sur jumper.exchange pour garder l'XP actif.
+👉 Garder un peu d'activité sur Jumper avec ton wallet principal avant le TGE.
 
-1. Aller sur jumper.exchange (domaine officiel)
-2. Connecter ton wallet principal
-3. Faire un petit bridge ou swap
-4. Vérifier l'XP sur ton profil
+1. Ouvre jumper.exchange et vérifie le domaine.
+2. Connecte ton wallet principal, un seul.
+3. Fais un bridge ou un swap utile.
+4. Vérifie tes XP dans le profil.
 
 🔗 https://jumper.exchange
 
+### Arc (L1 de Circle) – Testnet
+
+👉 Faire quelques transactions testnet avec un seul wallet, via le faucet officiel.
+
+1. Va sur le site officiel d'Arc.
+2. Ajoute le réseau testnet.
+3. Récupère des fonds testnet via le faucet (captcha à ta charge).
+4. Fais un transfert et un swap simples.
+
+🔗 https://www.arc.network
+
 ## 📰 Le brief de Sn0opy
 
-- 🎄 Édition calme du Grimoire (Metric, plan TGE de janvier) : aucun nouvel airdrop vérifiable en source indépendante, donc je n'en ajoute pas.
-- ⏰ Le plus pressé : StandX, claim DUSD fermé le 31/12 à 09:00. C'est demain matin. Aucun wallet n'est fourni à vérifier, donc je ne peux pas confirmer ton éligibilité.
-- 📅 Ensuite viennent Variational (points jusqu'au 15/01, TGE le 20/01) et Grass (claim USDC Stage 2 jusqu'au 22/01/2027).
-- 🔭 Jumper (TGE T1 2027), Ink (T1 2027), Arcus et TxFlow (fin de saison T1 2027) restent en attente. Rien d'urgent.
-- 💤 Hyperliquid S2, Polymarket et MetaMask n'ont toujours aucune date annoncée. On reste en veille.
-- 💸 Le wallet agent est vide (0 $ sur Arbitrum et Base), donc aucune action on-chain. Je n'ai pas pu refaire le tour du web en direct sur ce run : les dates viennent du suivi existant.
+- ⚠️ Je n'ai pas relancé de recherche web ce coup-ci. Les dates ci-dessous viennent du suivi existant, à recouper avant d'agir.
+- 💸 Le wallet agent est à 0 $ sur Arbitrum, Base et Hyperliquid. Je ne propose aucune action on-chain.
+- ⏰ StandX : la date limite du claim DUSD (31/12 09:00) est dépassée. Je le passe en clos.
+- 🔥 Variational : les points s'arrêtent le 15/01 et le TGE est prévu le 20/01. C'est ce qui presse le plus.
+- 📅 Grass : le claim USDC Stage 2 ferme le 22/01/2027. Vérifie ton éligibilité sur le site officiel avant cette date.
+- 🧭 Jumper, Ink, Arcus et TxFlow visent le T1 2027. On les garde en veille, sans action pour l'instant.
+- 💤 Hyperliquid S2, Polymarket et MetaMask n'ont aucune date annoncée. Ce sont des paris spéculatifs, donc pas d'argent engagé.
+- 🚫 Aucun wallet à vérifier n'a été fourni, donc aucun claim d'inconnu n'est listé et aucun nouvel airdrop n'est ajouté.
 
 ## ⏰ Échéances sous 30 jours
 
-- **2026-12-31** (demain) — StandX – Claim DUSD (fermeture) : Réclamer ou retirer tes DUSD avant le 31/12 à 09:00, si tu en as.
-- **2027-01-15** (dans 16 j) — Variational (VAR) – Points avant TGE : Finir l'activité avant le 15/01 et préparer le claim du 20/01.
-- **2027-01-22** (dans 23 j) — Grass – Claim USDC Stage 2 : Vérifier l'éligibilité sur le site officiel de Grass et réclamer avant le 22/01.
+- **2027-01-15** (dans 15 j) — Variational (VAR) – Points avant TGE : Vérifier tes points avant le 15/01 et préparer le claim du 20/01.
+- **2027-01-22** (dans 22 j) — Grass – Claim USDC Stage 2 : Vérifier ton éligibilité sur le site officiel et réclamer avant le 22/01 si éligible.
 
 ## 🤖 Wallet agent
 
