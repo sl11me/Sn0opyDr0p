@@ -3,26 +3,29 @@
     "hyperliquid-s2": {
       "slug": "hyperliquid-s2",
       "name": "Hyperliquid – 2e airdrop HYPE (spéculatif)",
-      "chain": "Hyperliquid",
+      "chain": "Hyperliquid L1",
       "alive": true,
-      "summary": "Piste spéculative d'une 2e distribution HYPE. Rien n'est annoncé par l'équipe.",
+      "summary": "Un 2e airdrop HYPE est une rumeur. L'équipe n'a rien annoncé. On parie sur l'usage et le staking.",
       "potential": 3,
       "effort": 2,
       "risk": 3,
       "cost_usd": "0-50$",
       "deadline": "Aucune annonce",
       "deadline_date": "",
-      "next_action": "Rien à faire tant que rien n'est annoncé. Utiliser Hyperliquid normalement.",
+      "next_action": "Attendre une annonce officielle. Le stake HYPE ne se fait que si le budget le permet, et le wallet agent est vide.",
       "who": "attendre",
       "action_url": "https://app.hyperliquid.xyz",
       "how_to": [],
-      "steps": [],
+      "steps": [
+        "Utiliser Hyperliquid normalement",
+        "Surveiller les annonces officielles"
+      ],
       "links": [
         "hyperliquid.xyz"
       ],
       "red_flags": [
         "Aucune annonce officielle",
-        "Le staking bloque les fonds 7 jours à la sortie"
+        "Stake bloqué 1 jour, sortie en 7 jours"
       ],
       "eligibility": "",
       "sources": [],
@@ -33,22 +36,29 @@
       "name": "Arcus – Points Saison 1 (Robinhood Chain)",
       "chain": "Robinhood Chain",
       "alive": true,
-      "summary": "Programme de points saison 1. Fin estimée au S1 2027.",
+      "summary": "Programme de points S1 sur Robinhood Chain. Fin estimée S1 2027, non confirmée.",
       "potential": 3,
       "effort": 3,
       "risk": 3,
-      "cost_usd": "10-50$",
+      "cost_usd": "~5-20$",
       "deadline": "Fin S1 estimée S1 2027",
       "deadline_date": "",
-      "next_action": "Surveiller les annonces officielles sur la fin de saison.",
-      "who": "attendre",
+      "next_action": "Continuer l'activité sur le site officiel et vérifier la date de fin de S1.",
+      "who": "toi",
       "action_url": "",
-      "how_to": [],
-      "steps": [],
+      "how_to": [
+        "Ouvrir le site officiel du projet (domaine à revérifier)",
+        "Connecter un seul wallet",
+        "Faire les actions qui donnent des points, sans approve illimité"
+      ],
+      "steps": [
+        "Activité régulière",
+        "Suivre les annonces"
+      ],
       "links": [],
       "red_flags": [
-        "Date de fin non confirmée",
-        "Je n'ai pas revérifié le site officiel"
+        "Domaine officiel à revérifier",
+        "Date de fin non confirmée"
       ],
       "eligibility": "",
       "sources": [],
@@ -88,30 +98,32 @@
     "jumper": {
       "slug": "jumper",
       "name": "Jumper – Airdrop $JUMP (XP)",
-      "chain": "Multi-chaînes",
+      "chain": "Multi-chain",
       "alive": true,
-      "summary": "Les XP gagnés via des bridges et swaps donneront droit à $JUMP. TGE prévu au T1 2027.",
-      "potential": 3,
+      "summary": "Les XP du bridge/swap Jumper (LI.FI) comptent pour le token JUMP, TGE attendu au T1 2027.",
+      "potential": 4,
       "effort": 2,
       "risk": 2,
-      "cost_usd": "5-30$",
+      "cost_usd": "~5-25$",
       "deadline": "TGE Q1 2027",
-      "deadline_date": "",
-      "next_action": "Garder un peu d'activité sur Jumper avec ton wallet principal avant le TGE.",
+      "deadline_date": "2027-03-31",
+      "next_action": "Faire un bridge ou swap avec ton wallet et suivre les XP avant le TGE.",
       "who": "toi",
       "action_url": "https://jumper.exchange",
       "how_to": [
-        "Ouvre jumper.exchange et vérifie le domaine.",
-        "Connecte ton wallet principal, un seul.",
-        "Fais un bridge ou un swap utile.",
-        "Vérifie tes XP dans le profil."
+        "Aller sur jumper.exchange (domaine exact)",
+        "Connecter ton wallet",
+        "Faire un swap ou bridge, puis regarder les XP dans le profil"
       ],
-      "steps": [],
+      "steps": [
+        "Transaction réelle",
+        "Vérifier les XP"
+      ],
       "links": [
         "jumper.exchange"
       ],
       "red_flags": [
-        "Les règles de conversion XP vers token peuvent changer"
+        "Date de TGE non garantie"
       ],
       "eligibility": "",
       "sources": [],
@@ -151,22 +163,29 @@
       "name": "TxFlow – Points perp DEX (Saison 1)",
       "chain": "Perp DEX",
       "alive": true,
-      "summary": "Points du perp DEX pour la saison 1, qui se termine au T1 2027.",
+      "summary": "Points de trading perp DEX en Saison 1, fin prévue au T1 2027.",
       "potential": 3,
       "effort": 3,
-      "risk": 3,
+      "risk": 4,
       "cost_usd": "10-50$",
       "deadline": "Fin S1 T1 2027",
-      "deadline_date": "",
-      "next_action": "Surveiller la fin de saison. Pas de dépôt sans vérification.",
-      "who": "attendre",
+      "deadline_date": "2027-03-31",
+      "next_action": "Continuer un volume modeste si ce n'est pas déjà fait. Vérifier le site officiel.",
+      "who": "toi",
       "action_url": "",
-      "how_to": [],
-      "steps": [],
+      "how_to": [
+        "Vérifier le domaine officiel",
+        "Connecter un seul wallet",
+        "Trader un petit volume sans levier excessif"
+      ],
+      "steps": [
+        "Volume modéré",
+        "Suivre les points"
+      ],
       "links": [],
       "red_flags": [
-        "Risque de trading sur un perp DEX",
-        "Je n'ai pas revérifié le site officiel"
+        "Projet récent",
+        "Risque de perte en trading perp"
       ],
       "eligibility": "",
       "sources": [],
@@ -177,19 +196,28 @@
       "name": "QFEX – Perp DEX RWA (pré-points)",
       "chain": "Perp DEX",
       "alive": true,
-      "summary": "Perp DEX sur actifs réels. La saison 0 de pré-points est en cours.",
+      "summary": "Saison 0 de pré-points sur un perp DEX d'actifs réels (RWA).",
       "potential": 3,
       "effort": 3,
       "risk": 3,
       "cost_usd": "10-50$",
       "deadline": "Saison 0 en cours",
       "deadline_date": "",
-      "next_action": "Attendre l'annonce de la saison 1.",
-      "who": "attendre",
-      "action_url": "",
-      "how_to": [],
-      "steps": [],
-      "links": [],
+      "next_action": "Trader un petit volume et suivre l'annonce de la Saison 1.",
+      "who": "toi",
+      "action_url": "https://qfex.com",
+      "how_to": [
+        "Aller sur qfex.com",
+        "Connecter ton wallet",
+        "Faire quelques trades de petite taille"
+      ],
+      "steps": [
+        "Petit volume",
+        "Suivi des points"
+      ],
+      "links": [
+        "qfex.com"
+      ],
       "red_flags": [
         "Aucun token confirmé"
       ],
@@ -227,21 +255,29 @@
       "name": "Titan Exchange – Points testnet",
       "chain": "Solana",
       "alive": true,
-      "summary": "Points testnet sur un agrégateur. Aucune fin n'est annoncée.",
-      "potential": 2,
+      "summary": "Points testnet sur l'agrégateur Titan. Pas de fin annoncée.",
+      "potential": 3,
       "effort": 2,
       "risk": 2,
-      "cost_usd": "0-10$",
+      "cost_usd": "~0-5$",
       "deadline": "Pas de fin annoncée",
       "deadline_date": "",
-      "next_action": "Rien d'urgent. Revérifier le statut du programme.",
-      "who": "attendre",
-      "action_url": "",
-      "how_to": [],
-      "steps": [],
-      "links": [],
+      "next_action": "Faire quelques swaps testnet de temps en temps.",
+      "who": "toi",
+      "action_url": "https://titan.exchange",
+      "how_to": [
+        "Aller sur titan.exchange",
+        "Connecter ton wallet",
+        "Faire des swaps testnet"
+      ],
+      "steps": [
+        "Swaps testnet"
+      ],
+      "links": [
+        "titan.exchange"
+      ],
       "red_flags": [
-        "Statut non revérifié aujourd'hui"
+        "Aucun airdrop confirmé"
       ],
       "eligibility": "",
       "sources": [],
@@ -329,24 +365,27 @@
       "name": "Polymarket – Token POLY (non daté)",
       "chain": "Polygon",
       "alive": true,
-      "summary": "Token POLY évoqué mais sans date. Spéculatif.",
+      "summary": "Token POLY évoqué par l'équipe, sans date. L'usage régulier reste la meilleure piste.",
       "potential": 4,
       "effort": 2,
       "risk": 3,
-      "cost_usd": "0-50$",
+      "cost_usd": "~10-50$",
       "deadline": "Aucune date",
       "deadline_date": "",
-      "next_action": "Rien à forcer. Garder un usage naturel.",
+      "next_action": "Continuer à parier de petits montants sur des marchés variés, avec un seul compte.",
       "who": "attendre",
       "action_url": "https://polymarket.com",
       "how_to": [],
-      "steps": [],
+      "steps": [
+        "Activité régulière",
+        "Attendre l'annonce"
+      ],
       "links": [
         "polymarket.com"
       ],
       "red_flags": [
-        "Pas de calendrier officiel",
-        "Restrictions géographiques possibles"
+        "Aucune date",
+        "Restrictions selon le pays"
       ],
       "eligibility": "",
       "sources": [],
@@ -357,29 +396,30 @@
       "name": "Arc (L1 de Circle) – Testnet",
       "chain": "Arc testnet",
       "alive": true,
-      "summary": "Testnet gratuit de la L1 de Circle. Aucun airdrop n'est annoncé, mais l'équipe est sérieuse.",
+      "summary": "Testnet de la L1 de Circle. Aucun airdrop annoncé, mais l'équipe est sérieuse.",
       "potential": 3,
       "effort": 2,
       "risk": 1,
       "cost_usd": "0$",
       "deadline": "Aucun airdrop annoncé",
       "deadline_date": "",
-      "next_action": "Faire quelques transactions testnet avec un seul wallet, via le faucet officiel.",
+      "next_action": "Faire quelques transactions testnet avec le faucet officiel.",
       "who": "toi",
       "action_url": "https://www.arc.network",
       "how_to": [
-        "Va sur le site officiel d'Arc.",
-        "Ajoute le réseau testnet.",
-        "Récupère des fonds testnet via le faucet (captcha à ta charge).",
-        "Fais un transfert et un swap simples."
+        "Aller sur le site officiel arc.network",
+        "Ajouter le réseau testnet et réclamer les fonds au faucet (captcha à ta charge)",
+        "Faire des transferts et des swaps testnet"
       ],
-      "steps": [],
+      "steps": [
+        "Faucet",
+        "Transactions testnet"
+      ],
       "links": [
-        "arc.network",
-        "circle.com"
+        "arc.network"
       ],
       "red_flags": [
-        "Aucune récompense confirmée"
+        "Aucun token ni airdrop annoncé"
       ],
       "eligibility": "",
       "sources": [],
@@ -390,60 +430,64 @@
       "name": "Grass – Claim USDC Stage 2",
       "chain": "Solana",
       "alive": true,
-      "summary": "Claim USDC du stage 2, ouvert jusqu'au 22/01/2027.",
+      "summary": "Claim USDC Stage 2 ouvert jusqu'au 22/01/2027, à réclamer seulement si ton wallet est éligible.",
       "potential": 3,
       "effort": 1,
       "risk": 2,
-      "cost_usd": "~0-2$",
+      "cost_usd": "gas ~0-1$",
       "deadline": "22/01/2027 claim",
       "deadline_date": "2027-01-22",
-      "next_action": "Vérifier ton éligibilité sur le site officiel et réclamer avant le 22/01 si éligible.",
+      "next_action": "Vérifier l'éligibilité sur le site officiel de Grass et réclamer avant le 22/01.",
       "who": "toi",
       "action_url": "https://www.grass.io",
       "how_to": [
-        "Va sur grass.io et vérifie le domaine.",
-        "Connecte ton wallet, un seul.",
-        "Consulte l'éligibilité.",
-        "Signe le claim, sans approve illimité."
+        "Aller sur grass.io (vérifier le domaine)",
+        "Connecter ton wallet Solana et regarder l'éligibilité",
+        "Signer le claim, sans approve illimité"
       ],
-      "steps": [],
+      "steps": [
+        "Vérifier",
+        "Claim"
+      ],
       "links": [
         "grass.io"
       ],
       "red_flags": [
-        "Faux sites de claim fréquents",
-        "Je n'ai pas vérifié ton éligibilité (aucun wallet fourni)"
+        "Faux sites de claim nombreux"
       ],
-      "eligibility": "",
+      "eligibility": "à vérifier avec le checker officiel",
       "sources": [],
       "first_seen": "2026-11-02"
     },
     "metamask-rewards": {
       "slug": "metamask-rewards",
       "name": "MetaMask – Rewards (token MASK)",
-      "chain": "Multi-chaînes",
+      "chain": "Multi-chain",
       "alive": true,
-      "summary": "Programme Rewards de MetaMask. Un token MASK est évoqué, sans date.",
+      "summary": "Programme Rewards de MetaMask, token MASK annoncé sans date.",
       "potential": 4,
       "effort": 2,
       "risk": 2,
-      "cost_usd": "5-30$",
+      "cost_usd": "~5-30$",
       "deadline": "Aucune date",
       "deadline_date": "",
-      "next_action": "Utiliser les swaps et les fonctions de MetaMask normalement, avec un seul wallet.",
+      "next_action": "Utiliser les swaps et le portefeuille MetaMask et suivre les points dans Rewards.",
       "who": "toi",
       "action_url": "https://metamask.io",
       "how_to": [
-        "Ouvre MetaMask et la section Rewards.",
-        "Active le programme avec ton compte principal.",
-        "Fais des swaps ou des activités éligibles."
+        "Ouvrir MetaMask et l'onglet Rewards",
+        "Activer le programme avec ton wallet",
+        "Faire des swaps ou des transactions"
       ],
-      "steps": [],
+      "steps": [
+        "Rewards",
+        "Swaps"
+      ],
       "links": [
         "metamask.io"
       ],
       "red_flags": [
-        "Aucun calendrier de token confirmé"
+        "Aucune date"
       ],
       "eligibility": "",
       "sources": [],
@@ -454,29 +498,31 @@
       "name": "Variational (VAR) – Points avant TGE",
       "chain": "Arbitrum",
       "alive": true,
-      "summary": "Les points s'arrêtent le 15/01 et le TGE est prévu le 20/01.",
+      "summary": "Les points s'arrêtent le 15/01 et le TGE est prévu le 20/01. Dernière ligne droite.",
       "potential": 4,
       "effort": 3,
       "risk": 3,
-      "cost_usd": "10-100$",
+      "cost_usd": "10-50$",
       "deadline": "15/01 points, 20/01 TGE",
       "deadline_date": "2027-01-15",
-      "next_action": "Vérifier tes points avant le 15/01 et préparer le claim du 20/01.",
+      "next_action": "Faire le volume utile avant le 15/01. Vérifier le claim après le TGE du 20/01.",
       "who": "toi",
-      "action_url": "https://omni.variational.io",
+      "action_url": "https://variational.io",
       "how_to": [
-        "Ouvre le site officiel de Variational et vérifie le domaine.",
-        "Consulte tes points avec ton wallet unique.",
-        "Fais un peu de volume avant le 15/01 si tu le souhaites, sans excès.",
-        "Au TGE, ne signe que sur le domaine officiel."
+        "Aller sur variational.io (vérifier le domaine)",
+        "Connecter ton wallet",
+        "Trader un petit volume avant le 15/01"
       ],
-      "steps": [],
+      "steps": [
+        "Volume",
+        "Attendre le TGE"
+      ],
       "links": [
         "variational.io"
       ],
       "red_flags": [
-        "Perp DEX : risque de perte en trading",
-        "Date du TGE à reconfirmer"
+        "Risque de perte en trading",
+        "Dates à revérifier"
       ],
       "eligibility": "",
       "sources": [],
@@ -485,29 +531,32 @@
     "ink-kraken": {
       "slug": "ink-kraken",
       "name": "Ink (Kraken) – Token INK",
-      "chain": "Ink",
+      "chain": "Ink (L2)",
       "alive": true,
-      "summary": "L2 de Kraken. Token INK attendu au T1 2027.",
+      "summary": "L2 de Kraken. Le token INK est attendu au T1 2027, avec une récompense probable pour les utilisateurs actifs.",
       "potential": 4,
       "effort": 2,
       "risk": 2,
-      "cost_usd": "5-30$",
+      "cost_usd": "~5-20$",
       "deadline": "Q1 2027",
-      "deadline_date": "",
-      "next_action": "Garder une activité régulière sur Ink et surveiller l'annonce du snapshot.",
+      "deadline_date": "2027-03-31",
+      "next_action": "Utiliser l'écosystème Ink avec ton wallet (bridge, swaps, prêt) et suivre les annonces.",
       "who": "toi",
       "action_url": "https://inkonchain.com",
       "how_to": [
-        "Bridge un peu d'ETH vers Ink via le bridge officiel.",
-        "Utilise quelques dApps de l'écosystème.",
-        "Surveille les annonces officielles."
+        "Aller sur inkonchain.com",
+        "Bridge un petit montant vers Ink",
+        "Utiliser une dApp de l'écosystème"
       ],
-      "steps": [],
+      "steps": [
+        "Bridge",
+        "dApps"
+      ],
       "links": [
         "inkonchain.com"
       ],
       "red_flags": [
-        "Pas de date de snapshot confirmée"
+        "Date et critères non confirmés"
       ],
       "eligibility": "",
       "sources": [],

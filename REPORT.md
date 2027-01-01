@@ -1,88 +1,121 @@
-# 🕵️ Sn0opy — compte rendu du 31/12/2026
+# 🕵️ Sn0opy — compte rendu du 01/01/2027
 
-📬 0 mail(s) de newsletters · 🪂 12 airdrops suivis · 🙋 6 à faire toi-même
+📬 0 mail(s) de newsletters · 🪂 12 airdrops suivis · 🙋 10 à faire toi-même
 
 ## 🙋 À toi de jouer
 
-### Variational (VAR) – Points avant TGE — ⏰ dans 15 j
+### Variational (VAR) – Points avant TGE — ⏰ dans 14 j
 
-👉 Vérifier tes points avant le 15/01 et préparer le claim du 20/01.
+👉 Faire le volume utile avant le 15/01. Vérifier le claim après le TGE du 20/01.
 
-1. Ouvre le site officiel de Variational et vérifie le domaine.
-2. Consulte tes points avec ton wallet unique.
-3. Fais un peu de volume avant le 15/01 si tu le souhaites, sans excès.
-4. Au TGE, ne signe que sur le domaine officiel.
+1. Aller sur variational.io (vérifier le domaine)
+2. Connecter ton wallet
+3. Trader un petit volume avant le 15/01
 
-🔗 https://omni.variational.io
+🔗 https://variational.io
 
-### Grass – Claim USDC Stage 2 — ⏰ dans 22 j
+### Grass – Claim USDC Stage 2 — ⏰ dans 21 j
 
-👉 Vérifier ton éligibilité sur le site officiel et réclamer avant le 22/01 si éligible.
+👉 Vérifier l'éligibilité sur le site officiel de Grass et réclamer avant le 22/01.
 
-1. Va sur grass.io et vérifie le domaine.
-2. Connecte ton wallet, un seul.
-3. Consulte l'éligibilité.
-4. Signe le claim, sans approve illimité.
+🎯 à vérifier avec le checker officiel
+
+1. Aller sur grass.io (vérifier le domaine)
+2. Connecter ton wallet Solana et regarder l'éligibilité
+3. Signer le claim, sans approve illimité
 
 🔗 https://www.grass.io
 
-### MetaMask – Rewards (token MASK)
+### Jumper – Airdrop $JUMP (XP) — ⏰ dans 89 j
 
-👉 Utiliser les swaps et les fonctions de MetaMask normalement, avec un seul wallet.
+👉 Faire un bridge ou swap avec ton wallet et suivre les XP avant le TGE.
 
-1. Ouvre MetaMask et la section Rewards.
-2. Active le programme avec ton compte principal.
-3. Fais des swaps ou des activités éligibles.
-
-🔗 https://metamask.io
-
-### Ink (Kraken) – Token INK
-
-👉 Garder une activité régulière sur Ink et surveiller l'annonce du snapshot.
-
-1. Bridge un peu d'ETH vers Ink via le bridge officiel.
-2. Utilise quelques dApps de l'écosystème.
-3. Surveille les annonces officielles.
-
-🔗 https://inkonchain.com
-
-### Jumper – Airdrop $JUMP (XP)
-
-👉 Garder un peu d'activité sur Jumper avec ton wallet principal avant le TGE.
-
-1. Ouvre jumper.exchange et vérifie le domaine.
-2. Connecte ton wallet principal, un seul.
-3. Fais un bridge ou un swap utile.
-4. Vérifie tes XP dans le profil.
+1. Aller sur jumper.exchange (domaine exact)
+2. Connecter ton wallet
+3. Faire un swap ou bridge, puis regarder les XP dans le profil
 
 🔗 https://jumper.exchange
 
+### Ink (Kraken) – Token INK — ⏰ dans 89 j
+
+👉 Utiliser l'écosystème Ink avec ton wallet (bridge, swaps, prêt) et suivre les annonces.
+
+1. Aller sur inkonchain.com
+2. Bridge un petit montant vers Ink
+3. Utiliser une dApp de l'écosystème
+
+🔗 https://inkonchain.com
+
+### TxFlow – Points perp DEX (Saison 1) — ⏰ dans 89 j
+
+👉 Continuer un volume modeste si ce n'est pas déjà fait. Vérifier le site officiel.
+
+1. Vérifier le domaine officiel
+2. Connecter un seul wallet
+3. Trader un petit volume sans levier excessif
+
+### MetaMask – Rewards (token MASK)
+
+👉 Utiliser les swaps et le portefeuille MetaMask et suivre les points dans Rewards.
+
+1. Ouvrir MetaMask et l'onglet Rewards
+2. Activer le programme avec ton wallet
+3. Faire des swaps ou des transactions
+
+🔗 https://metamask.io
+
+### Arcus – Points Saison 1 (Robinhood Chain)
+
+👉 Continuer l'activité sur le site officiel et vérifier la date de fin de S1.
+
+1. Ouvrir le site officiel du projet (domaine à revérifier)
+2. Connecter un seul wallet
+3. Faire les actions qui donnent des points, sans approve illimité
+
+### QFEX – Perp DEX RWA (pré-points)
+
+👉 Trader un petit volume et suivre l'annonce de la Saison 1.
+
+1. Aller sur qfex.com
+2. Connecter ton wallet
+3. Faire quelques trades de petite taille
+
+🔗 https://qfex.com
+
+### Titan Exchange – Points testnet
+
+👉 Faire quelques swaps testnet de temps en temps.
+
+1. Aller sur titan.exchange
+2. Connecter ton wallet
+3. Faire des swaps testnet
+
+🔗 https://titan.exchange
+
 ### Arc (L1 de Circle) – Testnet
 
-👉 Faire quelques transactions testnet avec un seul wallet, via le faucet officiel.
+👉 Faire quelques transactions testnet avec le faucet officiel.
 
-1. Va sur le site officiel d'Arc.
-2. Ajoute le réseau testnet.
-3. Récupère des fonds testnet via le faucet (captcha à ta charge).
-4. Fais un transfert et un swap simples.
+1. Aller sur le site officiel arc.network
+2. Ajouter le réseau testnet et réclamer les fonds au faucet (captcha à ta charge)
+3. Faire des transferts et des swaps testnet
 
 🔗 https://www.arc.network
 
 ## 📰 Le brief de Sn0opy
 
-- ⚠️ Je n'ai pas relancé de recherche web ce coup-ci. Les dates ci-dessous viennent du suivi existant, à recouper avant d'agir.
-- 💸 Le wallet agent est à 0 $ sur Arbitrum, Base et Hyperliquid. Je ne propose aucune action on-chain.
-- ⏰ StandX : la date limite du claim DUSD (31/12 09:00) est dépassée. Je le passe en clos.
-- 🔥 Variational : les points s'arrêtent le 15/01 et le TGE est prévu le 20/01. C'est ce qui presse le plus.
-- 📅 Grass : le claim USDC Stage 2 ferme le 22/01/2027. Vérifie ton éligibilité sur le site officiel avant cette date.
-- 🧭 Jumper, Ink, Arcus et TxFlow visent le T1 2027. On les garde en veille, sans action pour l'instant.
-- 💤 Hyperliquid S2, Polymarket et MetaMask n'ont aucune date annoncée. Ce sont des paris spéculatifs, donc pas d'argent engagé.
-- 🚫 Aucun wallet à vérifier n'a été fourni, donc aucun claim d'inconnu n'est listé et aucun nouvel airdrop n'est ajouté.
+- ⚠️ Je n'ai pas pu revérifier les dates en direct à ce run. Les fiches reprennent le suivi existant, donc contrôle les dates sur les sites officiels avant d'agir.
+- ⏰ Ça presse : Grass Stage 2 (claim avant le 22/01) et Variational (points jusqu'au 15/01, TGE le 20/01).
+- 🪂 Jumper (TGE Q1 2027) et Ink (Q1 2027) approchent. Continue l'activité normale avec ton wallet principal, rien de sybil.
+- 🧪 Arc testnet, Titan et QFEX restent des paris gratuits ou très peu chers, sans airdrop confirmé.
+- 💤 Hyperliquid S2, Polymarket et MetaMask n'ont aucune date. On les garde en veille.
+- 👛 Le wallet agent est vide (0 $ sur Arbitrum et Base), donc aucune action on-chain aujourd'hui. Le budget HYPE de 50 $ reste inutilisé.
+- 📭 Aucun wallet à vérifier n'a été fourni, donc je n'ai listé aucun claim d'inconnu. Je n'ai ajouté aucun nouvel airdrop faute de vérification fiable.
 
 ## ⏰ Échéances sous 30 jours
 
-- **2027-01-15** (dans 15 j) — Variational (VAR) – Points avant TGE : Vérifier tes points avant le 15/01 et préparer le claim du 20/01.
-- **2027-01-22** (dans 22 j) — Grass – Claim USDC Stage 2 : Vérifier ton éligibilité sur le site officiel et réclamer avant le 22/01 si éligible.
+- **2027-01-15** (dans 14 j) — Variational (VAR) – Points avant TGE : Faire le volume utile avant le 15/01. Vérifier le claim après le TGE du 20/01.
+- **2027-01-22** (dans 21 j) — Grass – Claim USDC Stage 2 : Vérifier l'éligibilité sur le site officiel de Grass et réclamer avant le 22/01.
 
 ## 🤖 Wallet agent
 
